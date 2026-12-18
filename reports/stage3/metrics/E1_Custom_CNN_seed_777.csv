@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,val_loss,val_accuracy,val_precision,val_recall,val_f1,training_time_sec,total_parameters,trainable_parameters
+E1_Custom_CNN,777,9,1.0404353618621827,0.6,0.4320043103448276,0.4163631541725601,0.40180375180375183,140.86656975746155,356484,356484

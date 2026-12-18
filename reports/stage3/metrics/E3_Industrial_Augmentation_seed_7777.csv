@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,val_loss,val_accuracy,val_precision,val_recall,val_f1,training_time_sec,total_parameters,trainable_parameters
+E3_Industrial_Augmentation,7777,9,0.9017416202105009,0.6961538461538461,0.756896551724138,0.5092356199905705,0.5068112014453479,151.8218367099762,11178564,2052

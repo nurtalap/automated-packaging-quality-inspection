@@ -1,0 +1,167 @@
+image_path,actual_class,predicted_class,confidence,correct,industrial_decision
+Crushed Box/20261218_173120.jpg,Crushed Box,Crushed Box,0.9994910955429077,True,Reject
+Crushed Box/20261218_173127.jpg,Crushed Box,Crushed Box,0.8580904603004456,True,Manual Inspection
+Crushed Box/20261218_173132.jpg,Crushed Box,Crushed Box,0.9808247685432434,True,Reject
+Crushed Box/20261218_173139.jpg,Crushed Box,Crushed Box,0.8331303000450134,True,Manual Inspection
+Crushed Box/20261218_173203.jpg,Crushed Box,Crushed Box,0.6162501573562622,True,Manual Inspection
+Crushed Box/20261218_173438.jpg,Crushed Box,Crushed Box,0.9997081160545349,True,Reject
+Crushed Box/20261218_173442.jpg,Crushed Box,Crushed Box,0.989784300327301,True,Reject
+Crushed Box/20261218_173449.jpg,Crushed Box,Crushed Box,0.9870170950889587,True,Reject
+Crushed Box/20261218_173456.jpg,Crushed Box,Crushed Box,0.9587323665618896,True,Reject
+Crushed Box/20261218_173522.jpg,Crushed Box,Crushed Box,0.9736047983169556,True,Reject
+Crushed Box/20261218_173612.jpg,Crushed Box,Crushed Box,0.6694384217262268,True,Manual Inspection
+Crushed Box/20261218_173618.jpg,Crushed Box,Crushed Box,0.5093414783477783,True,Manual Inspection
+Crushed Box/20261218_173623.jpg,Crushed Box,Crushed Box,0.6082293391227722,True,Manual Inspection
+Crushed Box/20261218_173629.jpg,Crushed Box,Crushed Box,0.6633259654045105,True,Manual Inspection
+Crushed Box/20261218_173635.jpg,Crushed Box,Torn Box,0.9679064154624939,False,Reject
+Crushed Box/20261218_173652.jpg,Crushed Box,Torn Box,0.9218060374259949,False,Manual Inspection
+Crushed Box/20261218_173659.jpg,Crushed Box,Torn Box,0.8822594285011292,False,Manual Inspection
+Crushed Box/20261218_173706.jpg,Crushed Box,Torn Box,0.6027871370315552,False,Manual Inspection
+Crushed Box/20261218_173720.jpg,Crushed Box,Torn Box,0.983168363571167,False,Reject
+Crushed Box/20261218_173727.jpg,Crushed Box,Crushed Box,0.7442851662635803,True,Manual Inspection
+Crushed Box/20261218_174030.jpg,Crushed Box,Crushed Box,0.8434771299362183,True,Manual Inspection
+Crushed Box/20261218_174039.jpg,Crushed Box,Torn Box,0.7485722303390503,False,Manual Inspection
+Crushed Box/20261218_174146.jpg,Crushed Box,Crushed Box,0.5036595463752747,True,Manual Inspection
+Crushed Box/20261218_174159.jpg,Crushed Box,Crushed Box,0.6042158007621765,True,Manual Inspection
+Crushed Box/20261218_174223.jpg,Crushed Box,Crushed Box,0.92743319272995,True,Manual Inspection
+Crushed Box/20261218_174313.jpg,Crushed Box,Crushed Box,0.9810981750488281,True,Reject
+Crushed Box/20261218_174321.jpg,Crushed Box,Crushed Box,0.8294881582260132,True,Manual Inspection
+Crushed Box/20261218_174330.jpg,Crushed Box,Torn Box,0.51526939868927,False,Manual Inspection
+Crushed Box/20261218_174349.jpg,Crushed Box,Intact Box,0.6163659691810608,False,Manual Inspection
+Crushed Box/20261218_174407.jpg,Crushed Box,Torn Box,0.8167459964752197,False,Manual Inspection
+Crushed Box/20261218_174450.jpg,Crushed Box,Crushed Box,0.9045982360839844,True,Manual Inspection
+Crushed Box/20261218_174455.jpg,Crushed Box,Crushed Box,0.6964782476425171,True,Manual Inspection
+Crushed Box/20261218_174522.jpg,Crushed Box,Torn Box,0.4990486204624176,False,Manual Inspection
+Crushed Box/20261218_174532.jpg,Crushed Box,Intact Box,0.4559680223464966,False,Manual Inspection
+Crushed Box/20261218_174545.jpg,Crushed Box,Crushed Box,0.9972854852676392,True,Reject
+Crushed Box/20261218_174622.jpg,Crushed Box,Crushed Box,0.9826397895812988,True,Reject
+Crushed Box/20261218_174632.jpg,Crushed Box,Intact Box,0.7749866843223572,False,Manual Inspection
+Crushed Box/20261218_174647.jpg,Crushed Box,Torn Box,0.9832010865211487,False,Reject
+Crushed Box/20261218_174657.jpg,Crushed Box,Crushed Box,0.9774690270423889,True,Reject
+Crushed Box/20261218_174722.jpg,Crushed Box,Crushed Box,0.672863781452179,True,Manual Inspection
+Crushed Box/20261218_175058.jpg,Crushed Box,Crushed Box,0.9451821446418762,True,Manual Inspection
+Intact Box/20261218_154334.jpg,Intact Box,Intact Box,0.845912754535675,True,Manual Inspection
+Intact Box/20261218_154350.jpg,Intact Box,Intact Box,0.9160348176956177,True,Manual Inspection
+Intact Box/20261218_154405.jpg,Intact Box,Punctured Box,0.4583079218864441,False,Manual Inspection
+Intact Box/20261218_154417.jpg,Intact Box,Intact Box,0.4819546043872833,True,Manual Inspection
+Intact Box/20261218_154432.jpg,Intact Box,Torn Box,0.6781923770904541,False,Manual Inspection
+Intact Box/20261218_154444.jpg,Intact Box,Intact Box,0.5419077277183533,True,Manual Inspection
+Intact Box/20261218_154500.jpg,Intact Box,Torn Box,0.5928282737731934,False,Manual Inspection
+Intact Box/20261218_154621.jpg,Intact Box,Torn Box,0.9974660873413086,False,Reject
+Intact Box/20261218_154656.jpg,Intact Box,Intact Box,0.7729412913322449,True,Manual Inspection
+Intact Box/20261218_154754.jpg,Intact Box,Intact Box,0.7036384344100952,True,Manual Inspection
+Intact Box/20261218_155003.jpg,Intact Box,Intact Box,0.4992271065711975,True,Manual Inspection
+Intact Box/20261218_155102.jpg,Intact Box,Torn Box,0.7274109125137329,False,Manual Inspection
+Intact Box/20261218_155124.jpg,Intact Box,Intact Box,0.3756342828273773,True,Manual Inspection
+Intact Box/20261218_155144.jpg,Intact Box,Torn Box,0.5403818488121033,False,Manual Inspection
+Intact Box/20261218_155205.jpg,Intact Box,Intact Box,0.9802165627479553,True,Accept
+Intact Box/20261218_155224.jpg,Intact Box,Torn Box,0.9727234840393066,False,Reject
+Intact Box/20261218_155243.jpg,Intact Box,Intact Box,0.8769683837890625,True,Manual Inspection
+Intact Box/20261218_155255.jpg,Intact Box,Intact Box,0.9360392689704895,True,Manual Inspection
+Intact Box/20261218_155329.jpg,Intact Box,Torn Box,0.9220179915428162,False,Manual Inspection
+Intact Box/20261218_155447.jpg,Intact Box,Intact Box,0.9004122614860535,True,Manual Inspection
+Intact Box/20261218_155634.jpg,Intact Box,Torn Box,0.6806689500808716,False,Manual Inspection
+Intact Box/20261218_155709.jpg,Intact Box,Intact Box,0.46613073348999023,True,Manual Inspection
+Intact Box/20261218_155735.jpg,Intact Box,Intact Box,0.5216814279556274,True,Manual Inspection
+Intact Box/20261218_155748.jpg,Intact Box,Intact Box,0.5356743335723877,True,Manual Inspection
+Intact Box/20261218_155826.jpg,Intact Box,Torn Box,0.4680214524269104,False,Manual Inspection
+Intact Box/20261218_155908.jpg,Intact Box,Torn Box,0.7235333323478699,False,Manual Inspection
+Intact Box/20261218_155929.jpg,Intact Box,Torn Box,0.7588433027267456,False,Manual Inspection
+Intact Box/20261218_155944.jpg,Intact Box,Intact Box,0.6077146530151367,True,Manual Inspection
+Intact Box/20261218_155959.jpg,Intact Box,Intact Box,0.7901648879051208,True,Manual Inspection
+Intact Box/20261218_160050.jpg,Intact Box,Torn Box,0.9206836819648743,False,Manual Inspection
+Intact Box/20261218_160134.jpg,Intact Box,Intact Box,0.5432212948799133,True,Manual Inspection
+Intact Box/20261218_160429.jpg,Intact Box,Intact Box,0.6868816614151001,True,Manual Inspection
+Intact Box/20261218_160501.jpg,Intact Box,Torn Box,0.659941554069519,False,Manual Inspection
+Intact Box/20261218_160516.jpg,Intact Box,Intact Box,0.8312824368476868,True,Manual Inspection
+Intact Box/20261218_160539.jpg,Intact Box,Intact Box,0.6032621264457703,True,Manual Inspection
+Intact Box/20261218_160601.jpg,Intact Box,Punctured Box,0.9848294854164124,False,Reject
+Intact Box/20261218_160615.jpg,Intact Box,Intact Box,0.8517491221427917,True,Manual Inspection
+Intact Box/20261218_160634.jpg,Intact Box,Intact Box,0.8348616361618042,True,Manual Inspection
+Intact Box/20261218_160729.jpg,Intact Box,Torn Box,0.8914382457733154,False,Manual Inspection
+Intact Box/20261218_160908.jpg,Intact Box,Intact Box,0.7819826602935791,True,Manual Inspection
+Punctured Box/20261218_162853.jpg,Punctured Box,Punctured Box,0.9999535083770752,True,Reject
+Punctured Box/20261218_162858.jpg,Punctured Box,Punctured Box,0.9995669722557068,True,Reject
+Punctured Box/20261218_162903.jpg,Punctured Box,Punctured Box,0.9585373401641846,True,Reject
+Punctured Box/20261218_162913.jpg,Punctured Box,Punctured Box,0.9933052659034729,True,Reject
+Punctured Box/20261218_162943.jpg,Punctured Box,Torn Box,0.8486630916595459,False,Manual Inspection
+Punctured Box/20261218_163039.jpg,Punctured Box,Punctured Box,0.9965289235115051,True,Reject
+Punctured Box/20261218_163116.jpg,Punctured Box,Punctured Box,0.9999182224273682,True,Reject
+Punctured Box/20261218_163208.jpg,Punctured Box,Punctured Box,0.9397718906402588,True,Manual Inspection
+Punctured Box/20261218_163240.jpg,Punctured Box,Intact Box,0.4969088137149811,False,Manual Inspection
+Punctured Box/20261218_163305.jpg,Punctured Box,Punctured Box,0.9597392082214355,True,Reject
+Punctured Box/20261218_163328.jpg,Punctured Box,Punctured Box,0.9923436045646667,True,Reject
+Punctured Box/20261218_163405.jpg,Punctured Box,Intact Box,0.5426720380783081,False,Manual Inspection
+Punctured Box/20261218_163413.jpg,Punctured Box,Punctured Box,0.815271258354187,True,Manual Inspection
+Punctured Box/20261218_163632.jpg,Punctured Box,Intact Box,0.5310090184211731,False,Manual Inspection
+Punctured Box/20261218_163823.jpg,Punctured Box,Punctured Box,0.998731791973114,True,Reject
+Punctured Box/20261218_163827.jpg,Punctured Box,Punctured Box,0.937515377998352,True,Manual Inspection
+Punctured Box/20261218_163838.jpg,Punctured Box,Punctured Box,0.6544815897941589,True,Manual Inspection
+Punctured Box/20261218_163859.jpg,Punctured Box,Punctured Box,0.9932504892349243,True,Reject
+Punctured Box/20261218_163956.jpg,Punctured Box,Torn Box,0.7777345776557922,False,Manual Inspection
+Punctured Box/20261218_164029.jpg,Punctured Box,Torn Box,0.6269285678863525,False,Manual Inspection
+Punctured Box/20261218_164059.jpg,Punctured Box,Punctured Box,0.9091604351997375,True,Manual Inspection
+Punctured Box/20261218_164217.jpg,Punctured Box,Torn Box,0.812304675579071,False,Manual Inspection
+Punctured Box/20261218_164228.jpg,Punctured Box,Punctured Box,0.9940325617790222,True,Reject
+Punctured Box/20261218_164238.jpg,Punctured Box,Torn Box,0.5501395463943481,False,Manual Inspection
+Punctured Box/20261218_164331.jpg,Punctured Box,Punctured Box,0.6209803223609924,True,Manual Inspection
+Punctured Box/20261218_164338.jpg,Punctured Box,Punctured Box,0.9964082837104797,True,Reject
+Punctured Box/20261218_164351.jpg,Punctured Box,Torn Box,0.7635579705238342,False,Manual Inspection
+Punctured Box/20261218_164534.jpg,Punctured Box,Intact Box,0.6118227243423462,False,Manual Inspection
+Punctured Box/20261218_165106.jpg,Punctured Box,Punctured Box,0.9994908571243286,True,Reject
+Punctured Box/20261218_165116.jpg,Punctured Box,Punctured Box,0.9999991655349731,True,Reject
+Punctured Box/20261218_165131.jpg,Punctured Box,Punctured Box,0.9991208910942078,True,Reject
+Punctured Box/20261218_165139.jpg,Punctured Box,Punctured Box,0.9999909400939941,True,Reject
+Punctured Box/20261218_165349.jpg,Punctured Box,Torn Box,0.6089367866516113,False,Manual Inspection
+Punctured Box/20261218_165406.jpg,Punctured Box,Torn Box,0.509850263595581,False,Manual Inspection
+Punctured Box/20261218_165507.jpg,Punctured Box,Punctured Box,0.9953746199607849,True,Reject
+Punctured Box/20261218_165519.jpg,Punctured Box,Punctured Box,0.9955904483795166,True,Reject
+Punctured Box/20261218_165553.jpg,Punctured Box,Punctured Box,0.9999876022338867,True,Reject
+Punctured Box/20261218_165610.jpg,Punctured Box,Punctured Box,0.9092621207237244,True,Manual Inspection
+Punctured Box/20261218_165619.jpg,Punctured Box,Punctured Box,0.9985436201095581,True,Reject
+Punctured Box/20261218_165628.jpg,Punctured Box,Punctured Box,0.9928064346313477,True,Reject
+Punctured Box/20261218_165745.jpg,Punctured Box,Punctured Box,0.9998366832733154,True,Reject
+Torn Box/20261218_170113.jpg,Torn Box,Torn Box,0.8463973999023438,True,Manual Inspection
+Torn Box/20261218_170119.jpg,Torn Box,Punctured Box,0.9770494103431702,False,Reject
+Torn Box/20261218_170128.jpg,Torn Box,Punctured Box,0.9863726496696472,False,Reject
+Torn Box/20261218_170153.jpg,Torn Box,Torn Box,0.935578465461731,True,Manual Inspection
+Torn Box/20261218_170159.jpg,Torn Box,Torn Box,0.9332034587860107,True,Manual Inspection
+Torn Box/20261218_170217.jpg,Torn Box,Punctured Box,0.9538537859916687,False,Reject
+Torn Box/20261218_170223.jpg,Torn Box,Punctured Box,0.9996565580368042,False,Reject
+Torn Box/20261218_170227.jpg,Torn Box,Punctured Box,0.9997573494911194,False,Reject
+Torn Box/20261218_170321.jpg,Torn Box,Punctured Box,0.9746909141540527,False,Reject
+Torn Box/20261218_170325.jpg,Torn Box,Torn Box,0.46859249472618103,True,Manual Inspection
+Torn Box/20261218_170329.jpg,Torn Box,Torn Box,0.9379764795303345,True,Manual Inspection
+Torn Box/20261218_170345.jpg,Torn Box,Punctured Box,0.9826188087463379,False,Reject
+Torn Box/20261218_170442.jpg,Torn Box,Punctured Box,0.43045222759246826,False,Manual Inspection
+Torn Box/20261218_170500.jpg,Torn Box,Punctured Box,0.9982859492301941,False,Reject
+Torn Box/20261218_170517.jpg,Torn Box,Punctured Box,0.992112398147583,False,Reject
+Torn Box/20261218_170715.jpg,Torn Box,Torn Box,0.4605643153190613,True,Manual Inspection
+Torn Box/20261218_170727.jpg,Torn Box,Intact Box,0.5233416557312012,False,Manual Inspection
+Torn Box/20261218_170744.jpg,Torn Box,Crushed Box,0.9226858019828796,False,Manual Inspection
+Torn Box/20261218_170752.jpg,Torn Box,Torn Box,0.7973995208740234,True,Manual Inspection
+Torn Box/20261218_170822.jpg,Torn Box,Torn Box,0.9780126214027405,True,Reject
+Torn Box/20261218_170831.jpg,Torn Box,Torn Box,0.9327430725097656,True,Manual Inspection
+Torn Box/20261218_170847.jpg,Torn Box,Torn Box,0.8313831090927124,True,Manual Inspection
+Torn Box/20261218_170856.jpg,Torn Box,Torn Box,0.49342089891433716,True,Manual Inspection
+Torn Box/20261218_171206.jpg,Torn Box,Torn Box,0.915003776550293,True,Manual Inspection
+Torn Box/20261218_171209.jpg,Torn Box,Torn Box,0.9906873106956482,True,Reject
+Torn Box/20261218_171217.jpg,Torn Box,Torn Box,0.839575469493866,True,Manual Inspection
+Torn Box/20261218_171240.jpg,Torn Box,Torn Box,0.9027113914489746,True,Manual Inspection
+Torn Box/20261218_171255.jpg,Torn Box,Torn Box,0.6714034080505371,True,Manual Inspection
+Torn Box/20261218_171302.jpg,Torn Box,Torn Box,0.949255645275116,True,Manual Inspection
+Torn Box/20261218_171315.jpg,Torn Box,Torn Box,0.8650968670845032,True,Manual Inspection
+Torn Box/20261218_171329.jpg,Torn Box,Torn Box,0.9680941104888916,True,Reject
+Torn Box/20261218_171431.jpg,Torn Box,Torn Box,0.9315803647041321,True,Manual Inspection
+Torn Box/20261218_171436.jpg,Torn Box,Torn Box,0.97196364402771,True,Reject
+Torn Box/20261218_171439.jpg,Torn Box,Torn Box,0.9276330471038818,True,Manual Inspection
+Torn Box/20261218_171445.jpg,Torn Box,Torn Box,0.47626394033432007,True,Manual Inspection
+Torn Box/20261218_171500.jpg,Torn Box,Punctured Box,0.9689319729804993,False,Reject
+Torn Box/20261218_171550.jpg,Torn Box,Torn Box,0.7132301330566406,True,Manual Inspection
+Torn Box/20261218_171603.jpg,Torn Box,Torn Box,0.44256606698036194,True,Manual Inspection
+Torn Box/20261218_171623.jpg,Torn Box,Punctured Box,0.9986662864685059,False,Reject
+Torn Box/20261218_171638.jpg,Torn Box,Punctured Box,0.987941324710846,False,Reject
+Torn Box/20261218_171715.jpg,Torn Box,Punctured Box,0.9873114824295044,False,Reject
+Torn Box/20261218_171718.jpg,Torn Box,Punctured Box,0.9747759699821472,False,Reject
+Torn Box/20261218_171726.jpg,Torn Box,Punctured Box,0.9792327284812927,False,Reject
+Torn Box/20261218_171734.jpg,Torn Box,Torn Box,0.5371603965759277,True,Manual Inspection

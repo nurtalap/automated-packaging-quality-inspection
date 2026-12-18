@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,mean_f1,std_f1,checkpoint
+E8_Adaptive_LR,777,6,0.5836522631852521,0.01480773484840716,/content/drive/MyDrive/DL test Photo/stage3/checkpoints/E8_Adaptive_LR_seed_777.pth

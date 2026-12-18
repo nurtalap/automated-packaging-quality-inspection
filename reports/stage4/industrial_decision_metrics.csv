@@ -1,0 +1,2 @@
+Confidence Threshold,Accepted,Rejected,Manual Inspection,False Acceptance Rate (%),False Rejection Rate (%),Automatic Coverage (%)
+0.95,1,58,107,0.0,7.5,35.54216867469879

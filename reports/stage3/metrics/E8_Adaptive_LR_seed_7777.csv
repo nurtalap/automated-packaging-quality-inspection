@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,val_loss,val_accuracy,val_precision,val_recall,val_f1,training_time_sec,total_parameters,trainable_parameters
+E8_Adaptive_LR,7777,10,1.1588655563501211,0.6923076923076923,0.6004273504273504,0.5598850777934936,0.5668265171361146,147.35459733009338,11178564,8395780

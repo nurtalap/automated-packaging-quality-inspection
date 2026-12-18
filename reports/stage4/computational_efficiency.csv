@@ -1,0 +1,2 @@
+Model,Device,Parameters,Checkpoint Size (MiB),Mean Latency (ms),Latency SD (ms),P95 Latency (ms),Batch Throughput (images/sec),End-to-End Throughput (images/sec)
+E8_Adaptive_LR,cuda,11178564,42.71680736541748,5.125573969994548,1.6325579292491297,6.7818831500517245,1232.3890060912017,5.0361612342158075

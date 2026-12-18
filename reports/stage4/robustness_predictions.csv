@@ -1,0 +1,997 @@
+condition,image,actual_class,predicted_class,confidence
+Original,Crushed Box/20261218_173120.jpg,Crushed Box,Crushed Box,0.9994910955429077
+Original,Crushed Box/20261218_173127.jpg,Crushed Box,Crushed Box,0.8580904603004456
+Original,Crushed Box/20261218_173132.jpg,Crushed Box,Crushed Box,0.9808247685432434
+Original,Crushed Box/20261218_173139.jpg,Crushed Box,Crushed Box,0.8331303000450134
+Original,Crushed Box/20261218_173203.jpg,Crushed Box,Crushed Box,0.6162501573562622
+Original,Crushed Box/20261218_173438.jpg,Crushed Box,Crushed Box,0.9997081160545349
+Original,Crushed Box/20261218_173442.jpg,Crushed Box,Crushed Box,0.989784300327301
+Original,Crushed Box/20261218_173449.jpg,Crushed Box,Crushed Box,0.9870170950889587
+Original,Crushed Box/20261218_173456.jpg,Crushed Box,Crushed Box,0.9587323665618896
+Original,Crushed Box/20261218_173522.jpg,Crushed Box,Crushed Box,0.9736047983169556
+Original,Crushed Box/20261218_173612.jpg,Crushed Box,Crushed Box,0.6694384217262268
+Original,Crushed Box/20261218_173618.jpg,Crushed Box,Crushed Box,0.5093414783477783
+Original,Crushed Box/20261218_173623.jpg,Crushed Box,Crushed Box,0.6082293391227722
+Original,Crushed Box/20261218_173629.jpg,Crushed Box,Crushed Box,0.6633259654045105
+Original,Crushed Box/20261218_173635.jpg,Crushed Box,Torn Box,0.9679064154624939
+Original,Crushed Box/20261218_173652.jpg,Crushed Box,Torn Box,0.9218060374259949
+Original,Crushed Box/20261218_173659.jpg,Crushed Box,Torn Box,0.8822594285011292
+Original,Crushed Box/20261218_173706.jpg,Crushed Box,Torn Box,0.6027871370315552
+Original,Crushed Box/20261218_173720.jpg,Crushed Box,Torn Box,0.983168363571167
+Original,Crushed Box/20261218_173727.jpg,Crushed Box,Crushed Box,0.7442851662635803
+Original,Crushed Box/20261218_174030.jpg,Crushed Box,Crushed Box,0.8434771299362183
+Original,Crushed Box/20261218_174039.jpg,Crushed Box,Torn Box,0.7485722303390503
+Original,Crushed Box/20261218_174146.jpg,Crushed Box,Crushed Box,0.5036595463752747
+Original,Crushed Box/20261218_174159.jpg,Crushed Box,Crushed Box,0.6042158007621765
+Original,Crushed Box/20261218_174223.jpg,Crushed Box,Crushed Box,0.92743319272995
+Original,Crushed Box/20261218_174313.jpg,Crushed Box,Crushed Box,0.9810981750488281
+Original,Crushed Box/20261218_174321.jpg,Crushed Box,Crushed Box,0.8294881582260132
+Original,Crushed Box/20261218_174330.jpg,Crushed Box,Torn Box,0.51526939868927
+Original,Crushed Box/20261218_174349.jpg,Crushed Box,Intact Box,0.6163659691810608
+Original,Crushed Box/20261218_174407.jpg,Crushed Box,Torn Box,0.8167459964752197
+Original,Crushed Box/20261218_174450.jpg,Crushed Box,Crushed Box,0.9045982360839844
+Original,Crushed Box/20261218_174455.jpg,Crushed Box,Crushed Box,0.6964782476425171
+Original,Crushed Box/20261218_174522.jpg,Crushed Box,Torn Box,0.4990486204624176
+Original,Crushed Box/20261218_174532.jpg,Crushed Box,Intact Box,0.4559680223464966
+Original,Crushed Box/20261218_174545.jpg,Crushed Box,Crushed Box,0.9972854852676392
+Original,Crushed Box/20261218_174622.jpg,Crushed Box,Crushed Box,0.9826397895812988
+Original,Crushed Box/20261218_174632.jpg,Crushed Box,Intact Box,0.7749866843223572
+Original,Crushed Box/20261218_174647.jpg,Crushed Box,Torn Box,0.9832010865211487
+Original,Crushed Box/20261218_174657.jpg,Crushed Box,Crushed Box,0.9774690270423889
+Original,Crushed Box/20261218_174722.jpg,Crushed Box,Crushed Box,0.672863781452179
+Original,Crushed Box/20261218_175058.jpg,Crushed Box,Crushed Box,0.9451821446418762
+Original,Intact Box/20261218_154334.jpg,Intact Box,Intact Box,0.845912754535675
+Original,Intact Box/20261218_154350.jpg,Intact Box,Intact Box,0.9160348176956177
+Original,Intact Box/20261218_154405.jpg,Intact Box,Punctured Box,0.4583079218864441
+Original,Intact Box/20261218_154417.jpg,Intact Box,Intact Box,0.4819546043872833
+Original,Intact Box/20261218_154432.jpg,Intact Box,Torn Box,0.6781923770904541
+Original,Intact Box/20261218_154444.jpg,Intact Box,Intact Box,0.5419077277183533
+Original,Intact Box/20261218_154500.jpg,Intact Box,Torn Box,0.5928282737731934
+Original,Intact Box/20261218_154621.jpg,Intact Box,Torn Box,0.9974660873413086
+Original,Intact Box/20261218_154656.jpg,Intact Box,Intact Box,0.7729412913322449
+Original,Intact Box/20261218_154754.jpg,Intact Box,Intact Box,0.7036384344100952
+Original,Intact Box/20261218_155003.jpg,Intact Box,Intact Box,0.4992271065711975
+Original,Intact Box/20261218_155102.jpg,Intact Box,Torn Box,0.7274109125137329
+Original,Intact Box/20261218_155124.jpg,Intact Box,Intact Box,0.3756342828273773
+Original,Intact Box/20261218_155144.jpg,Intact Box,Torn Box,0.5403818488121033
+Original,Intact Box/20261218_155205.jpg,Intact Box,Intact Box,0.9802165627479553
+Original,Intact Box/20261218_155224.jpg,Intact Box,Torn Box,0.9727234840393066
+Original,Intact Box/20261218_155243.jpg,Intact Box,Intact Box,0.8769683837890625
+Original,Intact Box/20261218_155255.jpg,Intact Box,Intact Box,0.9360392689704895
+Original,Intact Box/20261218_155329.jpg,Intact Box,Torn Box,0.9220179915428162
+Original,Intact Box/20261218_155447.jpg,Intact Box,Intact Box,0.9004122614860535
+Original,Intact Box/20261218_155634.jpg,Intact Box,Torn Box,0.6806689500808716
+Original,Intact Box/20261218_155709.jpg,Intact Box,Intact Box,0.46613073348999023
+Original,Intact Box/20261218_155735.jpg,Intact Box,Intact Box,0.5216814279556274
+Original,Intact Box/20261218_155748.jpg,Intact Box,Intact Box,0.5356743335723877
+Original,Intact Box/20261218_155826.jpg,Intact Box,Torn Box,0.4680214524269104
+Original,Intact Box/20261218_155908.jpg,Intact Box,Torn Box,0.7235333323478699
+Original,Intact Box/20261218_155929.jpg,Intact Box,Torn Box,0.7588433027267456
+Original,Intact Box/20261218_155944.jpg,Intact Box,Intact Box,0.6077146530151367
+Original,Intact Box/20261218_155959.jpg,Intact Box,Intact Box,0.7901648879051208
+Original,Intact Box/20261218_160050.jpg,Intact Box,Torn Box,0.9206836819648743
+Original,Intact Box/20261218_160134.jpg,Intact Box,Intact Box,0.5432212948799133
+Original,Intact Box/20261218_160429.jpg,Intact Box,Intact Box,0.6868816614151001
+Original,Intact Box/20261218_160501.jpg,Intact Box,Torn Box,0.659941554069519
+Original,Intact Box/20261218_160516.jpg,Intact Box,Intact Box,0.8312824368476868
+Original,Intact Box/20261218_160539.jpg,Intact Box,Intact Box,0.6032621264457703
+Original,Intact Box/20261218_160601.jpg,Intact Box,Punctured Box,0.9848294854164124
+Original,Intact Box/20261218_160615.jpg,Intact Box,Intact Box,0.8517491221427917
+Original,Intact Box/20261218_160634.jpg,Intact Box,Intact Box,0.8348616361618042
+Original,Intact Box/20261218_160729.jpg,Intact Box,Torn Box,0.8914382457733154
+Original,Intact Box/20261218_160908.jpg,Intact Box,Intact Box,0.7819826602935791
+Original,Punctured Box/20261218_162853.jpg,Punctured Box,Punctured Box,0.9999535083770752
+Original,Punctured Box/20261218_162858.jpg,Punctured Box,Punctured Box,0.9995669722557068
+Original,Punctured Box/20261218_162903.jpg,Punctured Box,Punctured Box,0.9585373401641846
+Original,Punctured Box/20261218_162913.jpg,Punctured Box,Punctured Box,0.9933052659034729
+Original,Punctured Box/20261218_162943.jpg,Punctured Box,Torn Box,0.8486630916595459
+Original,Punctured Box/20261218_163039.jpg,Punctured Box,Punctured Box,0.9965289235115051
+Original,Punctured Box/20261218_163116.jpg,Punctured Box,Punctured Box,0.9999182224273682
+Original,Punctured Box/20261218_163208.jpg,Punctured Box,Punctured Box,0.9397718906402588
+Original,Punctured Box/20261218_163240.jpg,Punctured Box,Intact Box,0.4969088137149811
+Original,Punctured Box/20261218_163305.jpg,Punctured Box,Punctured Box,0.9597392082214355
+Original,Punctured Box/20261218_163328.jpg,Punctured Box,Punctured Box,0.9923436045646667
+Original,Punctured Box/20261218_163405.jpg,Punctured Box,Intact Box,0.5426720380783081
+Original,Punctured Box/20261218_163413.jpg,Punctured Box,Punctured Box,0.815271258354187
+Original,Punctured Box/20261218_163632.jpg,Punctured Box,Intact Box,0.5310090184211731
+Original,Punctured Box/20261218_163823.jpg,Punctured Box,Punctured Box,0.998731791973114
+Original,Punctured Box/20261218_163827.jpg,Punctured Box,Punctured Box,0.937515377998352
+Original,Punctured Box/20261218_163838.jpg,Punctured Box,Punctured Box,0.6544815897941589
+Original,Punctured Box/20261218_163859.jpg,Punctured Box,Punctured Box,0.9932504892349243
+Original,Punctured Box/20261218_163956.jpg,Punctured Box,Torn Box,0.7777345776557922
+Original,Punctured Box/20261218_164029.jpg,Punctured Box,Torn Box,0.6269285678863525
+Original,Punctured Box/20261218_164059.jpg,Punctured Box,Punctured Box,0.9091604351997375
+Original,Punctured Box/20261218_164217.jpg,Punctured Box,Torn Box,0.812304675579071
+Original,Punctured Box/20261218_164228.jpg,Punctured Box,Punctured Box,0.9940325617790222
+Original,Punctured Box/20261218_164238.jpg,Punctured Box,Torn Box,0.5501395463943481
+Original,Punctured Box/20261218_164331.jpg,Punctured Box,Punctured Box,0.6209803223609924
+Original,Punctured Box/20261218_164338.jpg,Punctured Box,Punctured Box,0.9964082837104797
+Original,Punctured Box/20261218_164351.jpg,Punctured Box,Torn Box,0.7635579705238342
+Original,Punctured Box/20261218_164534.jpg,Punctured Box,Intact Box,0.6118227243423462
+Original,Punctured Box/20261218_165106.jpg,Punctured Box,Punctured Box,0.9994908571243286
+Original,Punctured Box/20261218_165116.jpg,Punctured Box,Punctured Box,0.9999991655349731
+Original,Punctured Box/20261218_165131.jpg,Punctured Box,Punctured Box,0.9991208910942078
+Original,Punctured Box/20261218_165139.jpg,Punctured Box,Punctured Box,0.9999909400939941
+Original,Punctured Box/20261218_165349.jpg,Punctured Box,Torn Box,0.6089367866516113
+Original,Punctured Box/20261218_165406.jpg,Punctured Box,Torn Box,0.509850263595581
+Original,Punctured Box/20261218_165507.jpg,Punctured Box,Punctured Box,0.9953746199607849
+Original,Punctured Box/20261218_165519.jpg,Punctured Box,Punctured Box,0.9955904483795166
+Original,Punctured Box/20261218_165553.jpg,Punctured Box,Punctured Box,0.9999876022338867
+Original,Punctured Box/20261218_165610.jpg,Punctured Box,Punctured Box,0.9092621207237244
+Original,Punctured Box/20261218_165619.jpg,Punctured Box,Punctured Box,0.9985436201095581
+Original,Punctured Box/20261218_165628.jpg,Punctured Box,Punctured Box,0.9928064346313477
+Original,Punctured Box/20261218_165745.jpg,Punctured Box,Punctured Box,0.9998366832733154
+Original,Torn Box/20261218_170113.jpg,Torn Box,Torn Box,0.8463973999023438
+Original,Torn Box/20261218_170119.jpg,Torn Box,Punctured Box,0.9770494103431702
+Original,Torn Box/20261218_170128.jpg,Torn Box,Punctured Box,0.9863726496696472
+Original,Torn Box/20261218_170153.jpg,Torn Box,Torn Box,0.935578465461731
+Original,Torn Box/20261218_170159.jpg,Torn Box,Torn Box,0.9332034587860107
+Original,Torn Box/20261218_170217.jpg,Torn Box,Punctured Box,0.9538537859916687
+Original,Torn Box/20261218_170223.jpg,Torn Box,Punctured Box,0.9996565580368042
+Original,Torn Box/20261218_170227.jpg,Torn Box,Punctured Box,0.9997573494911194
+Original,Torn Box/20261218_170321.jpg,Torn Box,Punctured Box,0.9746909141540527
+Original,Torn Box/20261218_170325.jpg,Torn Box,Torn Box,0.46859249472618103
+Original,Torn Box/20261218_170329.jpg,Torn Box,Torn Box,0.9379764795303345
+Original,Torn Box/20261218_170345.jpg,Torn Box,Punctured Box,0.9826188087463379
+Original,Torn Box/20261218_170442.jpg,Torn Box,Punctured Box,0.43045222759246826
+Original,Torn Box/20261218_170500.jpg,Torn Box,Punctured Box,0.9982859492301941
+Original,Torn Box/20261218_170517.jpg,Torn Box,Punctured Box,0.992112398147583
+Original,Torn Box/20261218_170715.jpg,Torn Box,Torn Box,0.4605643153190613
+Original,Torn Box/20261218_170727.jpg,Torn Box,Intact Box,0.5233416557312012
+Original,Torn Box/20261218_170744.jpg,Torn Box,Crushed Box,0.9226858019828796
+Original,Torn Box/20261218_170752.jpg,Torn Box,Torn Box,0.7973995208740234
+Original,Torn Box/20261218_170822.jpg,Torn Box,Torn Box,0.9780126214027405
+Original,Torn Box/20261218_170831.jpg,Torn Box,Torn Box,0.9327430725097656
+Original,Torn Box/20261218_170847.jpg,Torn Box,Torn Box,0.8313831090927124
+Original,Torn Box/20261218_170856.jpg,Torn Box,Torn Box,0.49342089891433716
+Original,Torn Box/20261218_171206.jpg,Torn Box,Torn Box,0.915003776550293
+Original,Torn Box/20261218_171209.jpg,Torn Box,Torn Box,0.9906873106956482
+Original,Torn Box/20261218_171217.jpg,Torn Box,Torn Box,0.839575469493866
+Original,Torn Box/20261218_171240.jpg,Torn Box,Torn Box,0.9027113914489746
+Original,Torn Box/20261218_171255.jpg,Torn Box,Torn Box,0.6714034080505371
+Original,Torn Box/20261218_171302.jpg,Torn Box,Torn Box,0.949255645275116
+Original,Torn Box/20261218_171315.jpg,Torn Box,Torn Box,0.8650968670845032
+Original,Torn Box/20261218_171329.jpg,Torn Box,Torn Box,0.9680941104888916
+Original,Torn Box/20261218_171431.jpg,Torn Box,Torn Box,0.9315803647041321
+Original,Torn Box/20261218_171436.jpg,Torn Box,Torn Box,0.97196364402771
+Original,Torn Box/20261218_171439.jpg,Torn Box,Torn Box,0.9276330471038818
+Original,Torn Box/20261218_171445.jpg,Torn Box,Torn Box,0.47626394033432007
+Original,Torn Box/20261218_171500.jpg,Torn Box,Punctured Box,0.9689319729804993
+Original,Torn Box/20261218_171550.jpg,Torn Box,Torn Box,0.7132301330566406
+Original,Torn Box/20261218_171603.jpg,Torn Box,Torn Box,0.44256606698036194
+Original,Torn Box/20261218_171623.jpg,Torn Box,Punctured Box,0.9986662864685059
+Original,Torn Box/20261218_171638.jpg,Torn Box,Punctured Box,0.987941324710846
+Original,Torn Box/20261218_171715.jpg,Torn Box,Punctured Box,0.9873114824295044
+Original,Torn Box/20261218_171718.jpg,Torn Box,Punctured Box,0.9747759699821472
+Original,Torn Box/20261218_171726.jpg,Torn Box,Punctured Box,0.9792327284812927
+Original,Torn Box/20261218_171734.jpg,Torn Box,Torn Box,0.5371603965759277
+Poor Lighting,Crushed Box/20261218_173120.jpg,Crushed Box,Crushed Box,0.9999692440032959
+Poor Lighting,Crushed Box/20261218_173127.jpg,Crushed Box,Crushed Box,0.9040209054946899
+Poor Lighting,Crushed Box/20261218_173132.jpg,Crushed Box,Crushed Box,0.9274494647979736
+Poor Lighting,Crushed Box/20261218_173139.jpg,Crushed Box,Crushed Box,0.6914119720458984
+Poor Lighting,Crushed Box/20261218_173203.jpg,Crushed Box,Crushed Box,0.7359020709991455
+Poor Lighting,Crushed Box/20261218_173438.jpg,Crushed Box,Crushed Box,0.9987874627113342
+Poor Lighting,Crushed Box/20261218_173442.jpg,Crushed Box,Crushed Box,0.9558952450752258
+Poor Lighting,Crushed Box/20261218_173449.jpg,Crushed Box,Crushed Box,0.990260660648346
+Poor Lighting,Crushed Box/20261218_173456.jpg,Crushed Box,Crushed Box,0.9811193943023682
+Poor Lighting,Crushed Box/20261218_173522.jpg,Crushed Box,Crushed Box,0.9550417065620422
+Poor Lighting,Crushed Box/20261218_173612.jpg,Crushed Box,Crushed Box,0.7610517740249634
+Poor Lighting,Crushed Box/20261218_173618.jpg,Crushed Box,Torn Box,0.5672658681869507
+Poor Lighting,Crushed Box/20261218_173623.jpg,Crushed Box,Crushed Box,0.5309731364250183
+Poor Lighting,Crushed Box/20261218_173629.jpg,Crushed Box,Crushed Box,0.621717095375061
+Poor Lighting,Crushed Box/20261218_173635.jpg,Crushed Box,Torn Box,0.9512654542922974
+Poor Lighting,Crushed Box/20261218_173652.jpg,Crushed Box,Torn Box,0.6314464211463928
+Poor Lighting,Crushed Box/20261218_173659.jpg,Crushed Box,Torn Box,0.8660053014755249
+Poor Lighting,Crushed Box/20261218_173706.jpg,Crushed Box,Torn Box,0.7812710404396057
+Poor Lighting,Crushed Box/20261218_173720.jpg,Crushed Box,Torn Box,0.9799401164054871
+Poor Lighting,Crushed Box/20261218_173727.jpg,Crushed Box,Crushed Box,0.6642336249351501
+Poor Lighting,Crushed Box/20261218_174030.jpg,Crushed Box,Crushed Box,0.9719954133033752
+Poor Lighting,Crushed Box/20261218_174039.jpg,Crushed Box,Torn Box,0.6878688931465149
+Poor Lighting,Crushed Box/20261218_174146.jpg,Crushed Box,Crushed Box,0.7577604055404663
+Poor Lighting,Crushed Box/20261218_174159.jpg,Crushed Box,Crushed Box,0.7925602793693542
+Poor Lighting,Crushed Box/20261218_174223.jpg,Crushed Box,Crushed Box,0.9443876147270203
+Poor Lighting,Crushed Box/20261218_174313.jpg,Crushed Box,Crushed Box,0.9900012016296387
+Poor Lighting,Crushed Box/20261218_174321.jpg,Crushed Box,Crushed Box,0.9119989275932312
+Poor Lighting,Crushed Box/20261218_174330.jpg,Crushed Box,Torn Box,0.516725480556488
+Poor Lighting,Crushed Box/20261218_174349.jpg,Crushed Box,Intact Box,0.6412909626960754
+Poor Lighting,Crushed Box/20261218_174407.jpg,Crushed Box,Torn Box,0.8453134298324585
+Poor Lighting,Crushed Box/20261218_174450.jpg,Crushed Box,Crushed Box,0.9060236215591431
+Poor Lighting,Crushed Box/20261218_174455.jpg,Crushed Box,Crushed Box,0.5700134634971619
+Poor Lighting,Crushed Box/20261218_174522.jpg,Crushed Box,Crushed Box,0.5029046535491943
+Poor Lighting,Crushed Box/20261218_174532.jpg,Crushed Box,Torn Box,0.43228986859321594
+Poor Lighting,Crushed Box/20261218_174545.jpg,Crushed Box,Crushed Box,0.9919151067733765
+Poor Lighting,Crushed Box/20261218_174622.jpg,Crushed Box,Crushed Box,0.966497540473938
+Poor Lighting,Crushed Box/20261218_174632.jpg,Crushed Box,Intact Box,0.7557967901229858
+Poor Lighting,Crushed Box/20261218_174647.jpg,Crushed Box,Torn Box,0.978303849697113
+Poor Lighting,Crushed Box/20261218_174657.jpg,Crushed Box,Crushed Box,0.968329131603241
+Poor Lighting,Crushed Box/20261218_174722.jpg,Crushed Box,Crushed Box,0.9332829713821411
+Poor Lighting,Crushed Box/20261218_175058.jpg,Crushed Box,Crushed Box,0.8602333664894104
+Poor Lighting,Intact Box/20261218_154334.jpg,Intact Box,Intact Box,0.9114102125167847
+Poor Lighting,Intact Box/20261218_154350.jpg,Intact Box,Intact Box,0.8631682395935059
+Poor Lighting,Intact Box/20261218_154405.jpg,Intact Box,Punctured Box,0.6990047693252563
+Poor Lighting,Intact Box/20261218_154417.jpg,Intact Box,Torn Box,0.42658117413520813
+Poor Lighting,Intact Box/20261218_154432.jpg,Intact Box,Torn Box,0.6291077136993408
+Poor Lighting,Intact Box/20261218_154444.jpg,Intact Box,Intact Box,0.6087749004364014
+Poor Lighting,Intact Box/20261218_154500.jpg,Intact Box,Torn Box,0.6711756587028503
+Poor Lighting,Intact Box/20261218_154621.jpg,Intact Box,Torn Box,0.9930816292762756
+Poor Lighting,Intact Box/20261218_154656.jpg,Intact Box,Intact Box,0.496145099401474
+Poor Lighting,Intact Box/20261218_154754.jpg,Intact Box,Intact Box,0.6572790145874023
+Poor Lighting,Intact Box/20261218_155003.jpg,Intact Box,Torn Box,0.4171752333641052
+Poor Lighting,Intact Box/20261218_155102.jpg,Intact Box,Torn Box,0.6180736422538757
+Poor Lighting,Intact Box/20261218_155124.jpg,Intact Box,Crushed Box,0.6233029961585999
+Poor Lighting,Intact Box/20261218_155144.jpg,Intact Box,Torn Box,0.4558577537536621
+Poor Lighting,Intact Box/20261218_155205.jpg,Intact Box,Intact Box,0.9490668177604675
+Poor Lighting,Intact Box/20261218_155224.jpg,Intact Box,Torn Box,0.9734758734703064
+Poor Lighting,Intact Box/20261218_155243.jpg,Intact Box,Intact Box,0.8644968271255493
+Poor Lighting,Intact Box/20261218_155255.jpg,Intact Box,Intact Box,0.9371217489242554
+Poor Lighting,Intact Box/20261218_155329.jpg,Intact Box,Torn Box,0.9402791261672974
+Poor Lighting,Intact Box/20261218_155447.jpg,Intact Box,Intact Box,0.9371568560600281
+Poor Lighting,Intact Box/20261218_155634.jpg,Intact Box,Torn Box,0.6133848428726196
+Poor Lighting,Intact Box/20261218_155709.jpg,Intact Box,Torn Box,0.4124924838542938
+Poor Lighting,Intact Box/20261218_155735.jpg,Intact Box,Intact Box,0.484476774930954
+Poor Lighting,Intact Box/20261218_155748.jpg,Intact Box,Torn Box,0.5778704881668091
+Poor Lighting,Intact Box/20261218_155826.jpg,Intact Box,Torn Box,0.49390941858291626
+Poor Lighting,Intact Box/20261218_155908.jpg,Intact Box,Torn Box,0.6312357187271118
+Poor Lighting,Intact Box/20261218_155929.jpg,Intact Box,Torn Box,0.8146844506263733
+Poor Lighting,Intact Box/20261218_155944.jpg,Intact Box,Intact Box,0.6812787652015686
+Poor Lighting,Intact Box/20261218_155959.jpg,Intact Box,Crushed Box,0.7149556875228882
+Poor Lighting,Intact Box/20261218_160050.jpg,Intact Box,Torn Box,0.8120348453521729
+Poor Lighting,Intact Box/20261218_160134.jpg,Intact Box,Torn Box,0.5952313542366028
+Poor Lighting,Intact Box/20261218_160429.jpg,Intact Box,Intact Box,0.5249404907226562
+Poor Lighting,Intact Box/20261218_160501.jpg,Intact Box,Torn Box,0.5406901836395264
+Poor Lighting,Intact Box/20261218_160516.jpg,Intact Box,Intact Box,0.7216066122055054
+Poor Lighting,Intact Box/20261218_160539.jpg,Intact Box,Crushed Box,0.5663755536079407
+Poor Lighting,Intact Box/20261218_160601.jpg,Intact Box,Punctured Box,0.9891758561134338
+Poor Lighting,Intact Box/20261218_160615.jpg,Intact Box,Intact Box,0.6063097715377808
+Poor Lighting,Intact Box/20261218_160634.jpg,Intact Box,Intact Box,0.5568219423294067
+Poor Lighting,Intact Box/20261218_160729.jpg,Intact Box,Torn Box,0.7864705920219421
+Poor Lighting,Intact Box/20261218_160908.jpg,Intact Box,Intact Box,0.8649673461914062
+Poor Lighting,Punctured Box/20261218_162853.jpg,Punctured Box,Punctured Box,0.9999988079071045
+Poor Lighting,Punctured Box/20261218_162858.jpg,Punctured Box,Punctured Box,0.9973191618919373
+Poor Lighting,Punctured Box/20261218_162903.jpg,Punctured Box,Punctured Box,0.9450334906578064
+Poor Lighting,Punctured Box/20261218_162913.jpg,Punctured Box,Punctured Box,0.9798383712768555
+Poor Lighting,Punctured Box/20261218_162943.jpg,Punctured Box,Torn Box,0.929596483707428
+Poor Lighting,Punctured Box/20261218_163039.jpg,Punctured Box,Punctured Box,0.9936662316322327
+Poor Lighting,Punctured Box/20261218_163116.jpg,Punctured Box,Punctured Box,0.9995761513710022
+Poor Lighting,Punctured Box/20261218_163208.jpg,Punctured Box,Punctured Box,0.950420618057251
+Poor Lighting,Punctured Box/20261218_163240.jpg,Punctured Box,Torn Box,0.5125141739845276
+Poor Lighting,Punctured Box/20261218_163305.jpg,Punctured Box,Punctured Box,0.9819679856300354
+Poor Lighting,Punctured Box/20261218_163328.jpg,Punctured Box,Punctured Box,0.9975230097770691
+Poor Lighting,Punctured Box/20261218_163405.jpg,Punctured Box,Intact Box,0.71705162525177
+Poor Lighting,Punctured Box/20261218_163413.jpg,Punctured Box,Punctured Box,0.6982653737068176
+Poor Lighting,Punctured Box/20261218_163632.jpg,Punctured Box,Torn Box,0.7113232016563416
+Poor Lighting,Punctured Box/20261218_163823.jpg,Punctured Box,Punctured Box,0.9998781681060791
+Poor Lighting,Punctured Box/20261218_163827.jpg,Punctured Box,Punctured Box,0.9397291541099548
+Poor Lighting,Punctured Box/20261218_163838.jpg,Punctured Box,Punctured Box,0.4587680697441101
+Poor Lighting,Punctured Box/20261218_163859.jpg,Punctured Box,Punctured Box,0.9688266515731812
+Poor Lighting,Punctured Box/20261218_163956.jpg,Punctured Box,Torn Box,0.7995768785476685
+Poor Lighting,Punctured Box/20261218_164029.jpg,Punctured Box,Torn Box,0.6021290421485901
+Poor Lighting,Punctured Box/20261218_164059.jpg,Punctured Box,Punctured Box,0.9838514924049377
+Poor Lighting,Punctured Box/20261218_164217.jpg,Punctured Box,Torn Box,0.4710012674331665
+Poor Lighting,Punctured Box/20261218_164228.jpg,Punctured Box,Punctured Box,0.9965535402297974
+Poor Lighting,Punctured Box/20261218_164238.jpg,Punctured Box,Punctured Box,0.7704916000366211
+Poor Lighting,Punctured Box/20261218_164331.jpg,Punctured Box,Punctured Box,0.7791149020195007
+Poor Lighting,Punctured Box/20261218_164338.jpg,Punctured Box,Punctured Box,0.9858476519584656
+Poor Lighting,Punctured Box/20261218_164351.jpg,Punctured Box,Torn Box,0.5989575982093811
+Poor Lighting,Punctured Box/20261218_164534.jpg,Punctured Box,Intact Box,0.693658173084259
+Poor Lighting,Punctured Box/20261218_165106.jpg,Punctured Box,Punctured Box,0.9993813037872314
+Poor Lighting,Punctured Box/20261218_165116.jpg,Punctured Box,Punctured Box,0.9999985694885254
+Poor Lighting,Punctured Box/20261218_165131.jpg,Punctured Box,Punctured Box,0.9985848665237427
+Poor Lighting,Punctured Box/20261218_165139.jpg,Punctured Box,Punctured Box,0.9999997615814209
+Poor Lighting,Punctured Box/20261218_165349.jpg,Punctured Box,Punctured Box,0.8147662878036499
+Poor Lighting,Punctured Box/20261218_165406.jpg,Punctured Box,Punctured Box,0.5575929880142212
+Poor Lighting,Punctured Box/20261218_165507.jpg,Punctured Box,Punctured Box,0.9843870997428894
+Poor Lighting,Punctured Box/20261218_165519.jpg,Punctured Box,Punctured Box,0.9994226694107056
+Poor Lighting,Punctured Box/20261218_165553.jpg,Punctured Box,Punctured Box,0.9999990463256836
+Poor Lighting,Punctured Box/20261218_165610.jpg,Punctured Box,Punctured Box,0.9549185633659363
+Poor Lighting,Punctured Box/20261218_165619.jpg,Punctured Box,Punctured Box,0.9996811151504517
+Poor Lighting,Punctured Box/20261218_165628.jpg,Punctured Box,Punctured Box,0.9969872832298279
+Poor Lighting,Punctured Box/20261218_165745.jpg,Punctured Box,Punctured Box,0.9999969005584717
+Poor Lighting,Torn Box/20261218_170113.jpg,Torn Box,Torn Box,0.8347635269165039
+Poor Lighting,Torn Box/20261218_170119.jpg,Torn Box,Punctured Box,0.9969969987869263
+Poor Lighting,Torn Box/20261218_170128.jpg,Torn Box,Punctured Box,0.9904670119285583
+Poor Lighting,Torn Box/20261218_170153.jpg,Torn Box,Torn Box,0.9296669363975525
+Poor Lighting,Torn Box/20261218_170159.jpg,Torn Box,Torn Box,0.9339082837104797
+Poor Lighting,Torn Box/20261218_170217.jpg,Torn Box,Punctured Box,0.9685645699501038
+Poor Lighting,Torn Box/20261218_170223.jpg,Torn Box,Punctured Box,0.9999239444732666
+Poor Lighting,Torn Box/20261218_170227.jpg,Torn Box,Punctured Box,0.9999117851257324
+Poor Lighting,Torn Box/20261218_170321.jpg,Torn Box,Punctured Box,0.8159860968589783
+Poor Lighting,Torn Box/20261218_170325.jpg,Torn Box,Torn Box,0.501839280128479
+Poor Lighting,Torn Box/20261218_170329.jpg,Torn Box,Torn Box,0.8420258164405823
+Poor Lighting,Torn Box/20261218_170345.jpg,Torn Box,Punctured Box,0.9281715154647827
+Poor Lighting,Torn Box/20261218_170442.jpg,Torn Box,Punctured Box,0.8844785690307617
+Poor Lighting,Torn Box/20261218_170500.jpg,Torn Box,Punctured Box,0.9992061257362366
+Poor Lighting,Torn Box/20261218_170517.jpg,Torn Box,Punctured Box,0.9932997226715088
+Poor Lighting,Torn Box/20261218_170715.jpg,Torn Box,Crushed Box,0.421296626329422
+Poor Lighting,Torn Box/20261218_170727.jpg,Torn Box,Punctured Box,0.49154385924339294
+Poor Lighting,Torn Box/20261218_170744.jpg,Torn Box,Crushed Box,0.983052134513855
+Poor Lighting,Torn Box/20261218_170752.jpg,Torn Box,Torn Box,0.6359344720840454
+Poor Lighting,Torn Box/20261218_170822.jpg,Torn Box,Torn Box,0.9798130989074707
+Poor Lighting,Torn Box/20261218_170831.jpg,Torn Box,Torn Box,0.8582990169525146
+Poor Lighting,Torn Box/20261218_170847.jpg,Torn Box,Torn Box,0.5597560405731201
+Poor Lighting,Torn Box/20261218_170856.jpg,Torn Box,Crushed Box,0.6410496830940247
+Poor Lighting,Torn Box/20261218_171206.jpg,Torn Box,Torn Box,0.8848848342895508
+Poor Lighting,Torn Box/20261218_171209.jpg,Torn Box,Torn Box,0.9789714813232422
+Poor Lighting,Torn Box/20261218_171217.jpg,Torn Box,Torn Box,0.8254483938217163
+Poor Lighting,Torn Box/20261218_171240.jpg,Torn Box,Torn Box,0.9631531238555908
+Poor Lighting,Torn Box/20261218_171255.jpg,Torn Box,Torn Box,0.5395886301994324
+Poor Lighting,Torn Box/20261218_171302.jpg,Torn Box,Torn Box,0.9764906167984009
+Poor Lighting,Torn Box/20261218_171315.jpg,Torn Box,Torn Box,0.9264533519744873
+Poor Lighting,Torn Box/20261218_171329.jpg,Torn Box,Torn Box,0.960460901260376
+Poor Lighting,Torn Box/20261218_171431.jpg,Torn Box,Torn Box,0.54240882396698
+Poor Lighting,Torn Box/20261218_171436.jpg,Torn Box,Torn Box,0.9544621109962463
+Poor Lighting,Torn Box/20261218_171439.jpg,Torn Box,Torn Box,0.8489851355552673
+Poor Lighting,Torn Box/20261218_171445.jpg,Torn Box,Crushed Box,0.7102388739585876
+Poor Lighting,Torn Box/20261218_171500.jpg,Torn Box,Punctured Box,0.9825125932693481
+Poor Lighting,Torn Box/20261218_171550.jpg,Torn Box,Torn Box,0.5154673457145691
+Poor Lighting,Torn Box/20261218_171603.jpg,Torn Box,Punctured Box,0.5202622413635254
+Poor Lighting,Torn Box/20261218_171623.jpg,Torn Box,Punctured Box,0.9989311099052429
+Poor Lighting,Torn Box/20261218_171638.jpg,Torn Box,Punctured Box,0.9961667656898499
+Poor Lighting,Torn Box/20261218_171715.jpg,Torn Box,Punctured Box,0.9720786213874817
+Poor Lighting,Torn Box/20261218_171718.jpg,Torn Box,Punctured Box,0.9755849242210388
+Poor Lighting,Torn Box/20261218_171726.jpg,Torn Box,Punctured Box,0.9893863201141357
+Poor Lighting,Torn Box/20261218_171734.jpg,Torn Box,Torn Box,0.6331501007080078
+Motion Blur,Crushed Box/20261218_173120.jpg,Crushed Box,Crushed Box,0.9996873140335083
+Motion Blur,Crushed Box/20261218_173127.jpg,Crushed Box,Crushed Box,0.9738134145736694
+Motion Blur,Crushed Box/20261218_173132.jpg,Crushed Box,Crushed Box,0.9849932193756104
+Motion Blur,Crushed Box/20261218_173139.jpg,Crushed Box,Crushed Box,0.9110561609268188
+Motion Blur,Crushed Box/20261218_173203.jpg,Crushed Box,Crushed Box,0.650302529335022
+Motion Blur,Crushed Box/20261218_173438.jpg,Crushed Box,Crushed Box,0.9979841709136963
+Motion Blur,Crushed Box/20261218_173442.jpg,Crushed Box,Crushed Box,0.9744054675102234
+Motion Blur,Crushed Box/20261218_173449.jpg,Crushed Box,Crushed Box,0.994766354560852
+Motion Blur,Crushed Box/20261218_173456.jpg,Crushed Box,Crushed Box,0.9662461280822754
+Motion Blur,Crushed Box/20261218_173522.jpg,Crushed Box,Crushed Box,0.9574881196022034
+Motion Blur,Crushed Box/20261218_173612.jpg,Crushed Box,Crushed Box,0.9357555508613586
+Motion Blur,Crushed Box/20261218_173618.jpg,Crushed Box,Crushed Box,0.5712717175483704
+Motion Blur,Crushed Box/20261218_173623.jpg,Crushed Box,Crushed Box,0.8634211421012878
+Motion Blur,Crushed Box/20261218_173629.jpg,Crushed Box,Crushed Box,0.5752896666526794
+Motion Blur,Crushed Box/20261218_173635.jpg,Crushed Box,Crushed Box,0.682887613773346
+Motion Blur,Crushed Box/20261218_173652.jpg,Crushed Box,Torn Box,0.5470804572105408
+Motion Blur,Crushed Box/20261218_173659.jpg,Crushed Box,Torn Box,0.7350062131881714
+Motion Blur,Crushed Box/20261218_173706.jpg,Crushed Box,Torn Box,0.710807204246521
+Motion Blur,Crushed Box/20261218_173720.jpg,Crushed Box,Torn Box,0.8623182773590088
+Motion Blur,Crushed Box/20261218_173727.jpg,Crushed Box,Crushed Box,0.8441788554191589
+Motion Blur,Crushed Box/20261218_174030.jpg,Crushed Box,Crushed Box,0.9909383058547974
+Motion Blur,Crushed Box/20261218_174039.jpg,Crushed Box,Crushed Box,0.5062410235404968
+Motion Blur,Crushed Box/20261218_174146.jpg,Crushed Box,Torn Box,0.45633018016815186
+Motion Blur,Crushed Box/20261218_174159.jpg,Crushed Box,Crushed Box,0.9542452692985535
+Motion Blur,Crushed Box/20261218_174223.jpg,Crushed Box,Crushed Box,0.9521280527114868
+Motion Blur,Crushed Box/20261218_174313.jpg,Crushed Box,Crushed Box,0.9967674016952515
+Motion Blur,Crushed Box/20261218_174321.jpg,Crushed Box,Crushed Box,0.8830132484436035
+Motion Blur,Crushed Box/20261218_174330.jpg,Crushed Box,Crushed Box,0.5210968852043152
+Motion Blur,Crushed Box/20261218_174349.jpg,Crushed Box,Crushed Box,0.9308651685714722
+Motion Blur,Crushed Box/20261218_174407.jpg,Crushed Box,Crushed Box,0.9125126004219055
+Motion Blur,Crushed Box/20261218_174450.jpg,Crushed Box,Crushed Box,0.9893379211425781
+Motion Blur,Crushed Box/20261218_174455.jpg,Crushed Box,Crushed Box,0.9502437114715576
+Motion Blur,Crushed Box/20261218_174522.jpg,Crushed Box,Crushed Box,0.6432436108589172
+Motion Blur,Crushed Box/20261218_174532.jpg,Crushed Box,Crushed Box,0.9096882343292236
+Motion Blur,Crushed Box/20261218_174545.jpg,Crushed Box,Crushed Box,0.9988489151000977
+Motion Blur,Crushed Box/20261218_174622.jpg,Crushed Box,Crushed Box,0.9975650310516357
+Motion Blur,Crushed Box/20261218_174632.jpg,Crushed Box,Intact Box,0.6815304756164551
+Motion Blur,Crushed Box/20261218_174647.jpg,Crushed Box,Torn Box,0.9953913688659668
+Motion Blur,Crushed Box/20261218_174657.jpg,Crushed Box,Crushed Box,0.9656188488006592
+Motion Blur,Crushed Box/20261218_174722.jpg,Crushed Box,Crushed Box,0.9989112615585327
+Motion Blur,Crushed Box/20261218_175058.jpg,Crushed Box,Crushed Box,0.9095103740692139
+Motion Blur,Intact Box/20261218_154334.jpg,Intact Box,Intact Box,0.682683527469635
+Motion Blur,Intact Box/20261218_154350.jpg,Intact Box,Intact Box,0.8257720470428467
+Motion Blur,Intact Box/20261218_154405.jpg,Intact Box,Punctured Box,0.779582679271698
+Motion Blur,Intact Box/20261218_154417.jpg,Intact Box,Torn Box,0.60308438539505
+Motion Blur,Intact Box/20261218_154432.jpg,Intact Box,Torn Box,0.6368696093559265
+Motion Blur,Intact Box/20261218_154444.jpg,Intact Box,Torn Box,0.6910325884819031
+Motion Blur,Intact Box/20261218_154500.jpg,Intact Box,Torn Box,0.7639455199241638
+Motion Blur,Intact Box/20261218_154621.jpg,Intact Box,Torn Box,0.9905597567558289
+Motion Blur,Intact Box/20261218_154656.jpg,Intact Box,Torn Box,0.6763675212860107
+Motion Blur,Intact Box/20261218_154754.jpg,Intact Box,Torn Box,0.5784552097320557
+Motion Blur,Intact Box/20261218_155003.jpg,Intact Box,Crushed Box,0.7471744418144226
+Motion Blur,Intact Box/20261218_155102.jpg,Intact Box,Torn Box,0.9619815349578857
+Motion Blur,Intact Box/20261218_155124.jpg,Intact Box,Crushed Box,0.8800544738769531
+Motion Blur,Intact Box/20261218_155144.jpg,Intact Box,Torn Box,0.46196457743644714
+Motion Blur,Intact Box/20261218_155205.jpg,Intact Box,Intact Box,0.9272214770317078
+Motion Blur,Intact Box/20261218_155224.jpg,Intact Box,Torn Box,0.9502511620521545
+Motion Blur,Intact Box/20261218_155243.jpg,Intact Box,Intact Box,0.5479903817176819
+Motion Blur,Intact Box/20261218_155255.jpg,Intact Box,Intact Box,0.570787787437439
+Motion Blur,Intact Box/20261218_155329.jpg,Intact Box,Torn Box,0.9532544016838074
+Motion Blur,Intact Box/20261218_155447.jpg,Intact Box,Intact Box,0.533113420009613
+Motion Blur,Intact Box/20261218_155634.jpg,Intact Box,Torn Box,0.8803339600563049
+Motion Blur,Intact Box/20261218_155709.jpg,Intact Box,Torn Box,0.5280197858810425
+Motion Blur,Intact Box/20261218_155735.jpg,Intact Box,Torn Box,0.5256003737449646
+Motion Blur,Intact Box/20261218_155748.jpg,Intact Box,Torn Box,0.6677196621894836
+Motion Blur,Intact Box/20261218_155826.jpg,Intact Box,Torn Box,0.5361471176147461
+Motion Blur,Intact Box/20261218_155908.jpg,Intact Box,Torn Box,0.6441524624824524
+Motion Blur,Intact Box/20261218_155929.jpg,Intact Box,Torn Box,0.890353798866272
+Motion Blur,Intact Box/20261218_155944.jpg,Intact Box,Intact Box,0.4362582862377167
+Motion Blur,Intact Box/20261218_155959.jpg,Intact Box,Crushed Box,0.9900777339935303
+Motion Blur,Intact Box/20261218_160050.jpg,Intact Box,Torn Box,0.9319792985916138
+Motion Blur,Intact Box/20261218_160134.jpg,Intact Box,Torn Box,0.8929557204246521
+Motion Blur,Intact Box/20261218_160429.jpg,Intact Box,Torn Box,0.4324242174625397
+Motion Blur,Intact Box/20261218_160501.jpg,Intact Box,Torn Box,0.6211731433868408
+Motion Blur,Intact Box/20261218_160516.jpg,Intact Box,Intact Box,0.6158110499382019
+Motion Blur,Intact Box/20261218_160539.jpg,Intact Box,Crushed Box,0.995998740196228
+Motion Blur,Intact Box/20261218_160601.jpg,Intact Box,Punctured Box,0.9919489622116089
+Motion Blur,Intact Box/20261218_160615.jpg,Intact Box,Intact Box,0.5550077557563782
+Motion Blur,Intact Box/20261218_160634.jpg,Intact Box,Intact Box,0.6781335473060608
+Motion Blur,Intact Box/20261218_160729.jpg,Intact Box,Torn Box,0.8606148958206177
+Motion Blur,Intact Box/20261218_160908.jpg,Intact Box,Punctured Box,0.540686845779419
+Motion Blur,Punctured Box/20261218_162853.jpg,Punctured Box,Punctured Box,0.9999215602874756
+Motion Blur,Punctured Box/20261218_162858.jpg,Punctured Box,Punctured Box,0.9995453953742981
+Motion Blur,Punctured Box/20261218_162903.jpg,Punctured Box,Punctured Box,0.9451583027839661
+Motion Blur,Punctured Box/20261218_162913.jpg,Punctured Box,Punctured Box,0.9962728023529053
+Motion Blur,Punctured Box/20261218_162943.jpg,Punctured Box,Torn Box,0.9485357403755188
+Motion Blur,Punctured Box/20261218_163039.jpg,Punctured Box,Punctured Box,0.9992128610610962
+Motion Blur,Punctured Box/20261218_163116.jpg,Punctured Box,Punctured Box,0.9995251893997192
+Motion Blur,Punctured Box/20261218_163208.jpg,Punctured Box,Punctured Box,0.9771085977554321
+Motion Blur,Punctured Box/20261218_163240.jpg,Punctured Box,Torn Box,0.5090300440788269
+Motion Blur,Punctured Box/20261218_163305.jpg,Punctured Box,Punctured Box,0.8815999031066895
+Motion Blur,Punctured Box/20261218_163328.jpg,Punctured Box,Punctured Box,0.9922524094581604
+Motion Blur,Punctured Box/20261218_163405.jpg,Punctured Box,Intact Box,0.535377025604248
+Motion Blur,Punctured Box/20261218_163413.jpg,Punctured Box,Punctured Box,0.957121729850769
+Motion Blur,Punctured Box/20261218_163632.jpg,Punctured Box,Crushed Box,0.43242740631103516
+Motion Blur,Punctured Box/20261218_163823.jpg,Punctured Box,Punctured Box,0.9998712539672852
+Motion Blur,Punctured Box/20261218_163827.jpg,Punctured Box,Punctured Box,0.9136038422584534
+Motion Blur,Punctured Box/20261218_163838.jpg,Punctured Box,Intact Box,0.4263173043727875
+Motion Blur,Punctured Box/20261218_163859.jpg,Punctured Box,Punctured Box,0.7062743306159973
+Motion Blur,Punctured Box/20261218_163956.jpg,Punctured Box,Torn Box,0.46987301111221313
+Motion Blur,Punctured Box/20261218_164029.jpg,Punctured Box,Torn Box,0.8135622143745422
+Motion Blur,Punctured Box/20261218_164059.jpg,Punctured Box,Punctured Box,0.8912700414657593
+Motion Blur,Punctured Box/20261218_164217.jpg,Punctured Box,Torn Box,0.7054027318954468
+Motion Blur,Punctured Box/20261218_164228.jpg,Punctured Box,Punctured Box,0.9458246827125549
+Motion Blur,Punctured Box/20261218_164238.jpg,Punctured Box,Torn Box,0.8208754062652588
+Motion Blur,Punctured Box/20261218_164331.jpg,Punctured Box,Punctured Box,0.7728036046028137
+Motion Blur,Punctured Box/20261218_164338.jpg,Punctured Box,Punctured Box,0.9915586709976196
+Motion Blur,Punctured Box/20261218_164351.jpg,Punctured Box,Torn Box,0.5010961890220642
+Motion Blur,Punctured Box/20261218_164534.jpg,Punctured Box,Intact Box,0.5588927865028381
+Motion Blur,Punctured Box/20261218_165106.jpg,Punctured Box,Punctured Box,0.9999805688858032
+Motion Blur,Punctured Box/20261218_165116.jpg,Punctured Box,Punctured Box,0.9998944997787476
+Motion Blur,Punctured Box/20261218_165131.jpg,Punctured Box,Punctured Box,0.9902442097663879
+Motion Blur,Punctured Box/20261218_165139.jpg,Punctured Box,Punctured Box,0.9999665021896362
+Motion Blur,Punctured Box/20261218_165349.jpg,Punctured Box,Torn Box,0.542244553565979
+Motion Blur,Punctured Box/20261218_165406.jpg,Punctured Box,Torn Box,0.7948896288871765
+Motion Blur,Punctured Box/20261218_165507.jpg,Punctured Box,Punctured Box,0.9927186965942383
+Motion Blur,Punctured Box/20261218_165519.jpg,Punctured Box,Punctured Box,0.9859419465065002
+Motion Blur,Punctured Box/20261218_165553.jpg,Punctured Box,Punctured Box,0.9999996423721313
+Motion Blur,Punctured Box/20261218_165610.jpg,Punctured Box,Punctured Box,0.745944619178772
+Motion Blur,Punctured Box/20261218_165619.jpg,Punctured Box,Punctured Box,0.9903672933578491
+Motion Blur,Punctured Box/20261218_165628.jpg,Punctured Box,Punctured Box,0.9948603510856628
+Motion Blur,Punctured Box/20261218_165745.jpg,Punctured Box,Punctured Box,1.0
+Motion Blur,Torn Box/20261218_170113.jpg,Torn Box,Torn Box,0.6152836084365845
+Motion Blur,Torn Box/20261218_170119.jpg,Torn Box,Punctured Box,0.9825023412704468
+Motion Blur,Torn Box/20261218_170128.jpg,Torn Box,Punctured Box,0.9911236763000488
+Motion Blur,Torn Box/20261218_170153.jpg,Torn Box,Torn Box,0.9577908515930176
+Motion Blur,Torn Box/20261218_170159.jpg,Torn Box,Torn Box,0.9791743159294128
+Motion Blur,Torn Box/20261218_170217.jpg,Torn Box,Punctured Box,0.7988778352737427
+Motion Blur,Torn Box/20261218_170223.jpg,Torn Box,Punctured Box,0.9978407621383667
+Motion Blur,Torn Box/20261218_170227.jpg,Torn Box,Punctured Box,0.9954527020454407
+Motion Blur,Torn Box/20261218_170321.jpg,Torn Box,Punctured Box,0.9288380742073059
+Motion Blur,Torn Box/20261218_170325.jpg,Torn Box,Torn Box,0.6714608669281006
+Motion Blur,Torn Box/20261218_170329.jpg,Torn Box,Torn Box,0.6830958724021912
+Motion Blur,Torn Box/20261218_170345.jpg,Torn Box,Punctured Box,0.9363728761672974
+Motion Blur,Torn Box/20261218_170442.jpg,Torn Box,Crushed Box,0.8324496150016785
+Motion Blur,Torn Box/20261218_170500.jpg,Torn Box,Punctured Box,0.9991673231124878
+Motion Blur,Torn Box/20261218_170517.jpg,Torn Box,Punctured Box,0.9983230233192444
+Motion Blur,Torn Box/20261218_170715.jpg,Torn Box,Torn Box,0.46117711067199707
+Motion Blur,Torn Box/20261218_170727.jpg,Torn Box,Crushed Box,0.643711268901825
+Motion Blur,Torn Box/20261218_170744.jpg,Torn Box,Crushed Box,0.9816556572914124
+Motion Blur,Torn Box/20261218_170752.jpg,Torn Box,Crushed Box,0.7740291953086853
+Motion Blur,Torn Box/20261218_170822.jpg,Torn Box,Torn Box,0.824143648147583
+Motion Blur,Torn Box/20261218_170831.jpg,Torn Box,Torn Box,0.6193296909332275
+Motion Blur,Torn Box/20261218_170847.jpg,Torn Box,Crushed Box,0.7628700137138367
+Motion Blur,Torn Box/20261218_170856.jpg,Torn Box,Crushed Box,0.6838991045951843
+Motion Blur,Torn Box/20261218_171206.jpg,Torn Box,Torn Box,0.9033169150352478
+Motion Blur,Torn Box/20261218_171209.jpg,Torn Box,Torn Box,0.966805100440979
+Motion Blur,Torn Box/20261218_171217.jpg,Torn Box,Torn Box,0.6403246521949768
+Motion Blur,Torn Box/20261218_171240.jpg,Torn Box,Torn Box,0.9602943658828735
+Motion Blur,Torn Box/20261218_171255.jpg,Torn Box,Punctured Box,0.593839168548584
+Motion Blur,Torn Box/20261218_171302.jpg,Torn Box,Torn Box,0.9628089666366577
+Motion Blur,Torn Box/20261218_171315.jpg,Torn Box,Torn Box,0.9935315251350403
+Motion Blur,Torn Box/20261218_171329.jpg,Torn Box,Torn Box,0.9735836386680603
+Motion Blur,Torn Box/20261218_171431.jpg,Torn Box,Torn Box,0.5987759828567505
+Motion Blur,Torn Box/20261218_171436.jpg,Torn Box,Torn Box,0.959003746509552
+Motion Blur,Torn Box/20261218_171439.jpg,Torn Box,Torn Box,0.703466534614563
+Motion Blur,Torn Box/20261218_171445.jpg,Torn Box,Crushed Box,0.7915317416191101
+Motion Blur,Torn Box/20261218_171500.jpg,Torn Box,Punctured Box,0.6982251405715942
+Motion Blur,Torn Box/20261218_171550.jpg,Torn Box,Torn Box,0.6813952326774597
+Motion Blur,Torn Box/20261218_171603.jpg,Torn Box,Crushed Box,0.8788493275642395
+Motion Blur,Torn Box/20261218_171623.jpg,Torn Box,Punctured Box,0.9655846357345581
+Motion Blur,Torn Box/20261218_171638.jpg,Torn Box,Punctured Box,0.9912325739860535
+Motion Blur,Torn Box/20261218_171715.jpg,Torn Box,Punctured Box,0.9978222846984863
+Motion Blur,Torn Box/20261218_171718.jpg,Torn Box,Punctured Box,0.9743203520774841
+Motion Blur,Torn Box/20261218_171726.jpg,Torn Box,Torn Box,0.8218405842781067
+Motion Blur,Torn Box/20261218_171734.jpg,Torn Box,Torn Box,0.8199989199638367
+Camera Rotation,Crushed Box/20261218_173120.jpg,Crushed Box,Crushed Box,0.9991796612739563
+Camera Rotation,Crushed Box/20261218_173127.jpg,Crushed Box,Crushed Box,0.7916831970214844
+Camera Rotation,Crushed Box/20261218_173132.jpg,Crushed Box,Crushed Box,0.9113686680793762
+Camera Rotation,Crushed Box/20261218_173139.jpg,Crushed Box,Crushed Box,0.9794510006904602
+Camera Rotation,Crushed Box/20261218_173203.jpg,Crushed Box,Crushed Box,0.6388709545135498
+Camera Rotation,Crushed Box/20261218_173438.jpg,Crushed Box,Crushed Box,0.9845521450042725
+Camera Rotation,Crushed Box/20261218_173442.jpg,Crushed Box,Crushed Box,0.8200184106826782
+Camera Rotation,Crushed Box/20261218_173449.jpg,Crushed Box,Crushed Box,0.895043671131134
+Camera Rotation,Crushed Box/20261218_173456.jpg,Crushed Box,Crushed Box,0.7931056022644043
+Camera Rotation,Crushed Box/20261218_173522.jpg,Crushed Box,Crushed Box,0.46543681621551514
+Camera Rotation,Crushed Box/20261218_173612.jpg,Crushed Box,Crushed Box,0.6307762861251831
+Camera Rotation,Crushed Box/20261218_173618.jpg,Crushed Box,Torn Box,0.9473075270652771
+Camera Rotation,Crushed Box/20261218_173623.jpg,Crushed Box,Crushed Box,0.4954010546207428
+Camera Rotation,Crushed Box/20261218_173629.jpg,Crushed Box,Torn Box,0.5457876920700073
+Camera Rotation,Crushed Box/20261218_173635.jpg,Crushed Box,Torn Box,0.8188619613647461
+Camera Rotation,Crushed Box/20261218_173652.jpg,Crushed Box,Torn Box,0.9396053552627563
+Camera Rotation,Crushed Box/20261218_173659.jpg,Crushed Box,Torn Box,0.7005988955497742
+Camera Rotation,Crushed Box/20261218_173706.jpg,Crushed Box,Punctured Box,0.9361478090286255
+Camera Rotation,Crushed Box/20261218_173720.jpg,Crushed Box,Torn Box,0.7396599650382996
+Camera Rotation,Crushed Box/20261218_173727.jpg,Crushed Box,Crushed Box,0.5528880953788757
+Camera Rotation,Crushed Box/20261218_174030.jpg,Crushed Box,Crushed Box,0.7913445830345154
+Camera Rotation,Crushed Box/20261218_174039.jpg,Crushed Box,Crushed Box,0.48280590772628784
+Camera Rotation,Crushed Box/20261218_174146.jpg,Crushed Box,Crushed Box,0.7927403450012207
+Camera Rotation,Crushed Box/20261218_174159.jpg,Crushed Box,Crushed Box,0.9070960879325867
+Camera Rotation,Crushed Box/20261218_174223.jpg,Crushed Box,Crushed Box,0.9127176403999329
+Camera Rotation,Crushed Box/20261218_174313.jpg,Crushed Box,Crushed Box,0.5534892082214355
+Camera Rotation,Crushed Box/20261218_174321.jpg,Crushed Box,Crushed Box,0.7888068556785583
+Camera Rotation,Crushed Box/20261218_174330.jpg,Crushed Box,Torn Box,0.6610308885574341
+Camera Rotation,Crushed Box/20261218_174349.jpg,Crushed Box,Intact Box,0.4659164845943451
+Camera Rotation,Crushed Box/20261218_174407.jpg,Crushed Box,Torn Box,0.7732303738594055
+Camera Rotation,Crushed Box/20261218_174450.jpg,Crushed Box,Crushed Box,0.9759722352027893
+Camera Rotation,Crushed Box/20261218_174455.jpg,Crushed Box,Crushed Box,0.5253185629844666
+Camera Rotation,Crushed Box/20261218_174522.jpg,Crushed Box,Crushed Box,0.5119572281837463
+Camera Rotation,Crushed Box/20261218_174532.jpg,Crushed Box,Crushed Box,0.8690805435180664
+Camera Rotation,Crushed Box/20261218_174545.jpg,Crushed Box,Crushed Box,0.7035983204841614
+Camera Rotation,Crushed Box/20261218_174622.jpg,Crushed Box,Crushed Box,0.7764299511909485
+Camera Rotation,Crushed Box/20261218_174632.jpg,Crushed Box,Intact Box,0.5355814099311829
+Camera Rotation,Crushed Box/20261218_174647.jpg,Crushed Box,Torn Box,0.7636926174163818
+Camera Rotation,Crushed Box/20261218_174657.jpg,Crushed Box,Crushed Box,0.9668980240821838
+Camera Rotation,Crushed Box/20261218_174722.jpg,Crushed Box,Crushed Box,0.8812196254730225
+Camera Rotation,Crushed Box/20261218_175058.jpg,Crushed Box,Torn Box,0.524083137512207
+Camera Rotation,Intact Box/20261218_154334.jpg,Intact Box,Intact Box,0.946356475353241
+Camera Rotation,Intact Box/20261218_154350.jpg,Intact Box,Intact Box,0.9779061675071716
+Camera Rotation,Intact Box/20261218_154405.jpg,Intact Box,Intact Box,0.39687320590019226
+Camera Rotation,Intact Box/20261218_154417.jpg,Intact Box,Crushed Box,0.6922287344932556
+Camera Rotation,Intact Box/20261218_154432.jpg,Intact Box,Intact Box,0.6179553270339966
+Camera Rotation,Intact Box/20261218_154444.jpg,Intact Box,Intact Box,0.7139861583709717
+Camera Rotation,Intact Box/20261218_154500.jpg,Intact Box,Intact Box,0.8727663159370422
+Camera Rotation,Intact Box/20261218_154621.jpg,Intact Box,Torn Box,0.9717639088630676
+Camera Rotation,Intact Box/20261218_154656.jpg,Intact Box,Intact Box,0.6870675683021545
+Camera Rotation,Intact Box/20261218_154754.jpg,Intact Box,Intact Box,0.49497613310813904
+Camera Rotation,Intact Box/20261218_155003.jpg,Intact Box,Crushed Box,0.49921974539756775
+Camera Rotation,Intact Box/20261218_155102.jpg,Intact Box,Torn Box,0.6322946548461914
+Camera Rotation,Intact Box/20261218_155124.jpg,Intact Box,Intact Box,0.4861185848712921
+Camera Rotation,Intact Box/20261218_155144.jpg,Intact Box,Intact Box,0.6882286667823792
+Camera Rotation,Intact Box/20261218_155205.jpg,Intact Box,Intact Box,0.8954947590827942
+Camera Rotation,Intact Box/20261218_155224.jpg,Intact Box,Crushed Box,0.47240355610847473
+Camera Rotation,Intact Box/20261218_155243.jpg,Intact Box,Intact Box,0.892034649848938
+Camera Rotation,Intact Box/20261218_155255.jpg,Intact Box,Intact Box,0.9354117512702942
+Camera Rotation,Intact Box/20261218_155329.jpg,Intact Box,Torn Box,0.5748193860054016
+Camera Rotation,Intact Box/20261218_155447.jpg,Intact Box,Intact Box,0.7261990308761597
+Camera Rotation,Intact Box/20261218_155634.jpg,Intact Box,Intact Box,0.5737121105194092
+Camera Rotation,Intact Box/20261218_155709.jpg,Intact Box,Intact Box,0.7364131212234497
+Camera Rotation,Intact Box/20261218_155735.jpg,Intact Box,Intact Box,0.4619109034538269
+Camera Rotation,Intact Box/20261218_155748.jpg,Intact Box,Intact Box,0.8017951846122742
+Camera Rotation,Intact Box/20261218_155826.jpg,Intact Box,Intact Box,0.7011396288871765
+Camera Rotation,Intact Box/20261218_155908.jpg,Intact Box,Torn Box,0.603468656539917
+Camera Rotation,Intact Box/20261218_155929.jpg,Intact Box,Torn Box,0.553312361240387
+Camera Rotation,Intact Box/20261218_155944.jpg,Intact Box,Intact Box,0.7056013941764832
+Camera Rotation,Intact Box/20261218_155959.jpg,Intact Box,Crushed Box,0.9859421849250793
+Camera Rotation,Intact Box/20261218_160050.jpg,Intact Box,Torn Box,0.5299562215805054
+Camera Rotation,Intact Box/20261218_160134.jpg,Intact Box,Torn Box,0.672164261341095
+Camera Rotation,Intact Box/20261218_160429.jpg,Intact Box,Torn Box,0.49977466464042664
+Camera Rotation,Intact Box/20261218_160501.jpg,Intact Box,Torn Box,0.4342697560787201
+Camera Rotation,Intact Box/20261218_160516.jpg,Intact Box,Intact Box,0.8913993239402771
+Camera Rotation,Intact Box/20261218_160539.jpg,Intact Box,Crushed Box,0.7268388867378235
+Camera Rotation,Intact Box/20261218_160601.jpg,Intact Box,Punctured Box,0.9963235855102539
+Camera Rotation,Intact Box/20261218_160615.jpg,Intact Box,Intact Box,0.7426294684410095
+Camera Rotation,Intact Box/20261218_160634.jpg,Intact Box,Intact Box,0.7910825610160828
+Camera Rotation,Intact Box/20261218_160729.jpg,Intact Box,Torn Box,0.5451568961143494
+Camera Rotation,Intact Box/20261218_160908.jpg,Intact Box,Punctured Box,0.8171287775039673
+Camera Rotation,Punctured Box/20261218_162853.jpg,Punctured Box,Punctured Box,0.999975323677063
+Camera Rotation,Punctured Box/20261218_162858.jpg,Punctured Box,Punctured Box,0.9743860960006714
+Camera Rotation,Punctured Box/20261218_162903.jpg,Punctured Box,Punctured Box,0.999907374382019
+Camera Rotation,Punctured Box/20261218_162913.jpg,Punctured Box,Punctured Box,0.9458712935447693
+Camera Rotation,Punctured Box/20261218_162943.jpg,Punctured Box,Torn Box,0.7880090475082397
+Camera Rotation,Punctured Box/20261218_163039.jpg,Punctured Box,Punctured Box,0.8351372480392456
+Camera Rotation,Punctured Box/20261218_163116.jpg,Punctured Box,Punctured Box,0.9981176853179932
+Camera Rotation,Punctured Box/20261218_163208.jpg,Punctured Box,Punctured Box,0.8276357650756836
+Camera Rotation,Punctured Box/20261218_163240.jpg,Punctured Box,Intact Box,0.5789009928703308
+Camera Rotation,Punctured Box/20261218_163305.jpg,Punctured Box,Punctured Box,0.9444741606712341
+Camera Rotation,Punctured Box/20261218_163328.jpg,Punctured Box,Punctured Box,0.9991182684898376
+Camera Rotation,Punctured Box/20261218_163405.jpg,Punctured Box,Intact Box,0.5175912976264954
+Camera Rotation,Punctured Box/20261218_163413.jpg,Punctured Box,Intact Box,0.7459033131599426
+Camera Rotation,Punctured Box/20261218_163632.jpg,Punctured Box,Intact Box,0.575748085975647
+Camera Rotation,Punctured Box/20261218_163823.jpg,Punctured Box,Punctured Box,0.9996442794799805
+Camera Rotation,Punctured Box/20261218_163827.jpg,Punctured Box,Punctured Box,0.97267085313797
+Camera Rotation,Punctured Box/20261218_163838.jpg,Punctured Box,Intact Box,0.845488429069519
+Camera Rotation,Punctured Box/20261218_163859.jpg,Punctured Box,Torn Box,0.6877253651618958
+Camera Rotation,Punctured Box/20261218_163956.jpg,Punctured Box,Intact Box,0.6968334913253784
+Camera Rotation,Punctured Box/20261218_164029.jpg,Punctured Box,Torn Box,0.623833179473877
+Camera Rotation,Punctured Box/20261218_164059.jpg,Punctured Box,Punctured Box,0.5981839895248413
+Camera Rotation,Punctured Box/20261218_164217.jpg,Punctured Box,Intact Box,0.41775810718536377
+Camera Rotation,Punctured Box/20261218_164228.jpg,Punctured Box,Punctured Box,0.9827927947044373
+Camera Rotation,Punctured Box/20261218_164238.jpg,Punctured Box,Punctured Box,0.6929560899734497
+Camera Rotation,Punctured Box/20261218_164331.jpg,Punctured Box,Intact Box,0.7015952467918396
+Camera Rotation,Punctured Box/20261218_164338.jpg,Punctured Box,Intact Box,0.518291175365448
+Camera Rotation,Punctured Box/20261218_164351.jpg,Punctured Box,Intact Box,0.8795440196990967
+Camera Rotation,Punctured Box/20261218_164534.jpg,Punctured Box,Intact Box,0.552511990070343
+Camera Rotation,Punctured Box/20261218_165106.jpg,Punctured Box,Punctured Box,0.9978748559951782
+Camera Rotation,Punctured Box/20261218_165116.jpg,Punctured Box,Punctured Box,0.9998908042907715
+Camera Rotation,Punctured Box/20261218_165131.jpg,Punctured Box,Punctured Box,0.9960927367210388
+Camera Rotation,Punctured Box/20261218_165139.jpg,Punctured Box,Punctured Box,0.9730392098426819
+Camera Rotation,Punctured Box/20261218_165349.jpg,Punctured Box,Torn Box,0.8620810508728027
+Camera Rotation,Punctured Box/20261218_165406.jpg,Punctured Box,Punctured Box,0.7824158072471619
+Camera Rotation,Punctured Box/20261218_165507.jpg,Punctured Box,Punctured Box,0.999984860420227
+Camera Rotation,Punctured Box/20261218_165519.jpg,Punctured Box,Punctured Box,0.9894630312919617
+Camera Rotation,Punctured Box/20261218_165553.jpg,Punctured Box,Punctured Box,0.9998663663864136
+Camera Rotation,Punctured Box/20261218_165610.jpg,Punctured Box,Punctured Box,0.6485449075698853
+Camera Rotation,Punctured Box/20261218_165619.jpg,Punctured Box,Punctured Box,0.9993804693222046
+Camera Rotation,Punctured Box/20261218_165628.jpg,Punctured Box,Punctured Box,0.9980831146240234
+Camera Rotation,Punctured Box/20261218_165745.jpg,Punctured Box,Punctured Box,0.9989803433418274
+Camera Rotation,Torn Box/20261218_170113.jpg,Torn Box,Torn Box,0.5248166918754578
+Camera Rotation,Torn Box/20261218_170119.jpg,Torn Box,Punctured Box,0.9535753130912781
+Camera Rotation,Torn Box/20261218_170128.jpg,Torn Box,Punctured Box,0.6043019890785217
+Camera Rotation,Torn Box/20261218_170153.jpg,Torn Box,Torn Box,0.9764525294303894
+Camera Rotation,Torn Box/20261218_170159.jpg,Torn Box,Punctured Box,0.7055081129074097
+Camera Rotation,Torn Box/20261218_170217.jpg,Torn Box,Punctured Box,0.9908189177513123
+Camera Rotation,Torn Box/20261218_170223.jpg,Torn Box,Punctured Box,0.9993719458580017
+Camera Rotation,Torn Box/20261218_170227.jpg,Torn Box,Punctured Box,0.9834496378898621
+Camera Rotation,Torn Box/20261218_170321.jpg,Torn Box,Punctured Box,0.9513784050941467
+Camera Rotation,Torn Box/20261218_170325.jpg,Torn Box,Torn Box,0.6746113896369934
+Camera Rotation,Torn Box/20261218_170329.jpg,Torn Box,Punctured Box,0.5118945837020874
+Camera Rotation,Torn Box/20261218_170345.jpg,Torn Box,Punctured Box,0.9300957322120667
+Camera Rotation,Torn Box/20261218_170442.jpg,Torn Box,Torn Box,0.8098796010017395
+Camera Rotation,Torn Box/20261218_170500.jpg,Torn Box,Punctured Box,0.9593974947929382
+Camera Rotation,Torn Box/20261218_170517.jpg,Torn Box,Punctured Box,0.9991564750671387
+Camera Rotation,Torn Box/20261218_170715.jpg,Torn Box,Intact Box,0.6651404500007629
+Camera Rotation,Torn Box/20261218_170727.jpg,Torn Box,Intact Box,0.4916905164718628
+Camera Rotation,Torn Box/20261218_170744.jpg,Torn Box,Torn Box,0.3954685628414154
+Camera Rotation,Torn Box/20261218_170752.jpg,Torn Box,Torn Box,0.5489906668663025
+Camera Rotation,Torn Box/20261218_170822.jpg,Torn Box,Torn Box,0.8498557806015015
+Camera Rotation,Torn Box/20261218_170831.jpg,Torn Box,Torn Box,0.7872359752655029
+Camera Rotation,Torn Box/20261218_170847.jpg,Torn Box,Intact Box,0.7774577140808105
+Camera Rotation,Torn Box/20261218_170856.jpg,Torn Box,Torn Box,0.6386186480522156
+Camera Rotation,Torn Box/20261218_171206.jpg,Torn Box,Torn Box,0.829845666885376
+Camera Rotation,Torn Box/20261218_171209.jpg,Torn Box,Torn Box,0.9240140318870544
+Camera Rotation,Torn Box/20261218_171217.jpg,Torn Box,Torn Box,0.7443787455558777
+Camera Rotation,Torn Box/20261218_171240.jpg,Torn Box,Torn Box,0.9724562764167786
+Camera Rotation,Torn Box/20261218_171255.jpg,Torn Box,Torn Box,0.6782958507537842
+Camera Rotation,Torn Box/20261218_171302.jpg,Torn Box,Torn Box,0.8162837624549866
+Camera Rotation,Torn Box/20261218_171315.jpg,Torn Box,Torn Box,0.8868759274482727
+Camera Rotation,Torn Box/20261218_171329.jpg,Torn Box,Torn Box,0.8945172429084778
+Camera Rotation,Torn Box/20261218_171431.jpg,Torn Box,Torn Box,0.8699037432670593
+Camera Rotation,Torn Box/20261218_171436.jpg,Torn Box,Torn Box,0.9653275012969971
+Camera Rotation,Torn Box/20261218_171439.jpg,Torn Box,Torn Box,0.9163707494735718
+Camera Rotation,Torn Box/20261218_171445.jpg,Torn Box,Torn Box,0.7721215486526489
+Camera Rotation,Torn Box/20261218_171500.jpg,Torn Box,Punctured Box,0.9919439554214478
+Camera Rotation,Torn Box/20261218_171550.jpg,Torn Box,Torn Box,0.9015859365463257
+Camera Rotation,Torn Box/20261218_171603.jpg,Torn Box,Torn Box,0.7698131799697876
+Camera Rotation,Torn Box/20261218_171623.jpg,Torn Box,Punctured Box,0.946574330329895
+Camera Rotation,Torn Box/20261218_171638.jpg,Torn Box,Punctured Box,0.9916336536407471
+Camera Rotation,Torn Box/20261218_171715.jpg,Torn Box,Punctured Box,0.975796103477478
+Camera Rotation,Torn Box/20261218_171718.jpg,Torn Box,Punctured Box,0.878044605255127
+Camera Rotation,Torn Box/20261218_171726.jpg,Torn Box,Punctured Box,0.9650527238845825
+Camera Rotation,Torn Box/20261218_171734.jpg,Torn Box,Torn Box,0.6423284411430359
+Gaussian Noise,Crushed Box/20261218_173120.jpg,Crushed Box,Crushed Box,0.998327910900116
+Gaussian Noise,Crushed Box/20261218_173127.jpg,Crushed Box,Crushed Box,0.8799286484718323
+Gaussian Noise,Crushed Box/20261218_173132.jpg,Crushed Box,Crushed Box,0.9642674326896667
+Gaussian Noise,Crushed Box/20261218_173139.jpg,Crushed Box,Crushed Box,0.5371367335319519
+Gaussian Noise,Crushed Box/20261218_173203.jpg,Crushed Box,Crushed Box,0.5792988538742065
+Gaussian Noise,Crushed Box/20261218_173438.jpg,Crushed Box,Crushed Box,0.9877981543540955
+Gaussian Noise,Crushed Box/20261218_173442.jpg,Crushed Box,Crushed Box,0.9103848338127136
+Gaussian Noise,Crushed Box/20261218_173449.jpg,Crushed Box,Crushed Box,0.990800678730011
+Gaussian Noise,Crushed Box/20261218_173456.jpg,Crushed Box,Crushed Box,0.6155599355697632
+Gaussian Noise,Crushed Box/20261218_173522.jpg,Crushed Box,Crushed Box,0.7593027949333191
+Gaussian Noise,Crushed Box/20261218_173612.jpg,Crushed Box,Torn Box,0.5577178001403809
+Gaussian Noise,Crushed Box/20261218_173618.jpg,Crushed Box,Torn Box,0.8310626149177551
+Gaussian Noise,Crushed Box/20261218_173623.jpg,Crushed Box,Crushed Box,0.51427161693573
+Gaussian Noise,Crushed Box/20261218_173629.jpg,Crushed Box,Crushed Box,0.5654886364936829
+Gaussian Noise,Crushed Box/20261218_173635.jpg,Crushed Box,Torn Box,0.9167076349258423
+Gaussian Noise,Crushed Box/20261218_173652.jpg,Crushed Box,Crushed Box,0.9247215390205383
+Gaussian Noise,Crushed Box/20261218_173659.jpg,Crushed Box,Punctured Box,0.427885502576828
+Gaussian Noise,Crushed Box/20261218_173706.jpg,Crushed Box,Torn Box,0.3122433125972748
+Gaussian Noise,Crushed Box/20261218_173720.jpg,Crushed Box,Crushed Box,0.7708863019943237
+Gaussian Noise,Crushed Box/20261218_173727.jpg,Crushed Box,Crushed Box,0.7880879044532776
+Gaussian Noise,Crushed Box/20261218_174030.jpg,Crushed Box,Intact Box,0.775837779045105
+Gaussian Noise,Crushed Box/20261218_174039.jpg,Crushed Box,Intact Box,0.7569748163223267
+Gaussian Noise,Crushed Box/20261218_174146.jpg,Crushed Box,Intact Box,0.7943872213363647
+Gaussian Noise,Crushed Box/20261218_174159.jpg,Crushed Box,Intact Box,0.9014522433280945
+Gaussian Noise,Crushed Box/20261218_174223.jpg,Crushed Box,Intact Box,0.5739490389823914
+Gaussian Noise,Crushed Box/20261218_174313.jpg,Crushed Box,Crushed Box,0.902819037437439
+Gaussian Noise,Crushed Box/20261218_174321.jpg,Crushed Box,Torn Box,0.5511071681976318
+Gaussian Noise,Crushed Box/20261218_174330.jpg,Crushed Box,Intact Box,0.6538394093513489
+Gaussian Noise,Crushed Box/20261218_174349.jpg,Crushed Box,Intact Box,0.9475752711296082
+Gaussian Noise,Crushed Box/20261218_174407.jpg,Crushed Box,Intact Box,0.39364200830459595
+Gaussian Noise,Crushed Box/20261218_174450.jpg,Crushed Box,Intact Box,0.4374774396419525
+Gaussian Noise,Crushed Box/20261218_174455.jpg,Crushed Box,Intact Box,0.6071563363075256
+Gaussian Noise,Crushed Box/20261218_174522.jpg,Crushed Box,Intact Box,0.9337902665138245
+Gaussian Noise,Crushed Box/20261218_174532.jpg,Crushed Box,Intact Box,0.9546961784362793
+Gaussian Noise,Crushed Box/20261218_174545.jpg,Crushed Box,Crushed Box,0.623633086681366
+Gaussian Noise,Crushed Box/20261218_174622.jpg,Crushed Box,Intact Box,0.770546019077301
+Gaussian Noise,Crushed Box/20261218_174632.jpg,Crushed Box,Intact Box,0.6781478524208069
+Gaussian Noise,Crushed Box/20261218_174647.jpg,Crushed Box,Torn Box,0.665615975856781
+Gaussian Noise,Crushed Box/20261218_174657.jpg,Crushed Box,Crushed Box,0.7825875878334045
+Gaussian Noise,Crushed Box/20261218_174722.jpg,Crushed Box,Intact Box,0.4898529350757599
+Gaussian Noise,Crushed Box/20261218_175058.jpg,Crushed Box,Intact Box,0.9844096899032593
+Gaussian Noise,Intact Box/20261218_154334.jpg,Intact Box,Intact Box,0.9343894124031067
+Gaussian Noise,Intact Box/20261218_154350.jpg,Intact Box,Intact Box,0.9944884777069092
+Gaussian Noise,Intact Box/20261218_154405.jpg,Intact Box,Intact Box,0.6801031827926636
+Gaussian Noise,Intact Box/20261218_154417.jpg,Intact Box,Torn Box,0.5886207818984985
+Gaussian Noise,Intact Box/20261218_154432.jpg,Intact Box,Intact Box,0.6468112468719482
+Gaussian Noise,Intact Box/20261218_154444.jpg,Intact Box,Intact Box,0.8770063519477844
+Gaussian Noise,Intact Box/20261218_154500.jpg,Intact Box,Intact Box,0.8800204396247864
+Gaussian Noise,Intact Box/20261218_154621.jpg,Intact Box,Torn Box,0.8739921450614929
+Gaussian Noise,Intact Box/20261218_154656.jpg,Intact Box,Intact Box,0.8191863894462585
+Gaussian Noise,Intact Box/20261218_154754.jpg,Intact Box,Intact Box,0.9129676818847656
+Gaussian Noise,Intact Box/20261218_155003.jpg,Intact Box,Intact Box,0.5965831279754639
+Gaussian Noise,Intact Box/20261218_155102.jpg,Intact Box,Intact Box,0.9159427881240845
+Gaussian Noise,Intact Box/20261218_155124.jpg,Intact Box,Intact Box,0.8829517960548401
+Gaussian Noise,Intact Box/20261218_155144.jpg,Intact Box,Intact Box,0.9874429106712341
+Gaussian Noise,Intact Box/20261218_155205.jpg,Intact Box,Intact Box,0.9950683116912842
+Gaussian Noise,Intact Box/20261218_155224.jpg,Intact Box,Intact Box,0.36277884244918823
+Gaussian Noise,Intact Box/20261218_155243.jpg,Intact Box,Intact Box,0.9909871220588684
+Gaussian Noise,Intact Box/20261218_155255.jpg,Intact Box,Intact Box,0.9948976635932922
+Gaussian Noise,Intact Box/20261218_155329.jpg,Intact Box,Intact Box,0.5162127017974854
+Gaussian Noise,Intact Box/20261218_155447.jpg,Intact Box,Intact Box,0.9750043749809265
+Gaussian Noise,Intact Box/20261218_155634.jpg,Intact Box,Torn Box,0.479238897562027
+Gaussian Noise,Intact Box/20261218_155709.jpg,Intact Box,Intact Box,0.7957987785339355
+Gaussian Noise,Intact Box/20261218_155735.jpg,Intact Box,Intact Box,0.7664811611175537
+Gaussian Noise,Intact Box/20261218_155748.jpg,Intact Box,Intact Box,0.7476060390472412
+Gaussian Noise,Intact Box/20261218_155826.jpg,Intact Box,Intact Box,0.9330121874809265
+Gaussian Noise,Intact Box/20261218_155908.jpg,Intact Box,Intact Box,0.5733804106712341
+Gaussian Noise,Intact Box/20261218_155929.jpg,Intact Box,Intact Box,0.8524182438850403
+Gaussian Noise,Intact Box/20261218_155944.jpg,Intact Box,Intact Box,0.878287672996521
+Gaussian Noise,Intact Box/20261218_155959.jpg,Intact Box,Intact Box,0.7683054804801941
+Gaussian Noise,Intact Box/20261218_160050.jpg,Intact Box,Intact Box,0.5306008458137512
+Gaussian Noise,Intact Box/20261218_160134.jpg,Intact Box,Intact Box,0.8881865739822388
+Gaussian Noise,Intact Box/20261218_160429.jpg,Intact Box,Intact Box,0.7412780523300171
+Gaussian Noise,Intact Box/20261218_160501.jpg,Intact Box,Intact Box,0.7170457243919373
+Gaussian Noise,Intact Box/20261218_160516.jpg,Intact Box,Intact Box,0.7878562211990356
+Gaussian Noise,Intact Box/20261218_160539.jpg,Intact Box,Intact Box,0.5658679604530334
+Gaussian Noise,Intact Box/20261218_160601.jpg,Intact Box,Punctured Box,0.9928745031356812
+Gaussian Noise,Intact Box/20261218_160615.jpg,Intact Box,Intact Box,0.5378338694572449
+Gaussian Noise,Intact Box/20261218_160634.jpg,Intact Box,Intact Box,0.9215257167816162
+Gaussian Noise,Intact Box/20261218_160729.jpg,Intact Box,Intact Box,0.6307404041290283
+Gaussian Noise,Intact Box/20261218_160908.jpg,Intact Box,Intact Box,0.6508491635322571
+Gaussian Noise,Punctured Box/20261218_162853.jpg,Punctured Box,Punctured Box,0.999985933303833
+Gaussian Noise,Punctured Box/20261218_162858.jpg,Punctured Box,Punctured Box,0.9980923533439636
+Gaussian Noise,Punctured Box/20261218_162903.jpg,Punctured Box,Punctured Box,0.993787944316864
+Gaussian Noise,Punctured Box/20261218_162913.jpg,Punctured Box,Punctured Box,0.9995632767677307
+Gaussian Noise,Punctured Box/20261218_162943.jpg,Punctured Box,Torn Box,0.616675078868866
+Gaussian Noise,Punctured Box/20261218_163039.jpg,Punctured Box,Punctured Box,0.9436135292053223
+Gaussian Noise,Punctured Box/20261218_163116.jpg,Punctured Box,Punctured Box,0.990577220916748
+Gaussian Noise,Punctured Box/20261218_163208.jpg,Punctured Box,Punctured Box,0.9264253377914429
+Gaussian Noise,Punctured Box/20261218_163240.jpg,Punctured Box,Intact Box,0.7301270365715027
+Gaussian Noise,Punctured Box/20261218_163305.jpg,Punctured Box,Punctured Box,0.9367680549621582
+Gaussian Noise,Punctured Box/20261218_163328.jpg,Punctured Box,Punctured Box,0.9989848732948303
+Gaussian Noise,Punctured Box/20261218_163405.jpg,Punctured Box,Intact Box,0.926762580871582
+Gaussian Noise,Punctured Box/20261218_163413.jpg,Punctured Box,Intact Box,0.482808917760849
+Gaussian Noise,Punctured Box/20261218_163632.jpg,Punctured Box,Intact Box,0.8941552042961121
+Gaussian Noise,Punctured Box/20261218_163823.jpg,Punctured Box,Punctured Box,0.9998749494552612
+Gaussian Noise,Punctured Box/20261218_163827.jpg,Punctured Box,Punctured Box,0.9784876704216003
+Gaussian Noise,Punctured Box/20261218_163838.jpg,Punctured Box,Intact Box,0.9623043537139893
+Gaussian Noise,Punctured Box/20261218_163859.jpg,Punctured Box,Punctured Box,0.9666650295257568
+Gaussian Noise,Punctured Box/20261218_163956.jpg,Punctured Box,Punctured Box,0.703007161617279
+Gaussian Noise,Punctured Box/20261218_164029.jpg,Punctured Box,Punctured Box,0.8969501852989197
+Gaussian Noise,Punctured Box/20261218_164059.jpg,Punctured Box,Punctured Box,0.9834107756614685
+Gaussian Noise,Punctured Box/20261218_164217.jpg,Punctured Box,Torn Box,0.5898928642272949
+Gaussian Noise,Punctured Box/20261218_164228.jpg,Punctured Box,Punctured Box,0.9930618405342102
+Gaussian Noise,Punctured Box/20261218_164238.jpg,Punctured Box,Punctured Box,0.8582395315170288
+Gaussian Noise,Punctured Box/20261218_164331.jpg,Punctured Box,Intact Box,0.5152478814125061
+Gaussian Noise,Punctured Box/20261218_164338.jpg,Punctured Box,Punctured Box,0.9931915402412415
+Gaussian Noise,Punctured Box/20261218_164351.jpg,Punctured Box,Torn Box,0.3850924074649811
+Gaussian Noise,Punctured Box/20261218_164534.jpg,Punctured Box,Intact Box,0.7220515608787537
+Gaussian Noise,Punctured Box/20261218_165106.jpg,Punctured Box,Punctured Box,0.9999353885650635
+Gaussian Noise,Punctured Box/20261218_165116.jpg,Punctured Box,Punctured Box,0.9999933242797852
+Gaussian Noise,Punctured Box/20261218_165131.jpg,Punctured Box,Punctured Box,0.9999014139175415
+Gaussian Noise,Punctured Box/20261218_165139.jpg,Punctured Box,Punctured Box,0.9999862909317017
+Gaussian Noise,Punctured Box/20261218_165349.jpg,Punctured Box,Punctured Box,0.6701920032501221
+Gaussian Noise,Punctured Box/20261218_165406.jpg,Punctured Box,Punctured Box,0.39465662837028503
+Gaussian Noise,Punctured Box/20261218_165507.jpg,Punctured Box,Punctured Box,0.9782016277313232
+Gaussian Noise,Punctured Box/20261218_165519.jpg,Punctured Box,Punctured Box,0.991773784160614
+Gaussian Noise,Punctured Box/20261218_165553.jpg,Punctured Box,Punctured Box,0.9999997615814209
+Gaussian Noise,Punctured Box/20261218_165610.jpg,Punctured Box,Punctured Box,0.648239016532898
+Gaussian Noise,Punctured Box/20261218_165619.jpg,Punctured Box,Punctured Box,0.9998631477355957
+Gaussian Noise,Punctured Box/20261218_165628.jpg,Punctured Box,Punctured Box,0.9869325757026672
+Gaussian Noise,Punctured Box/20261218_165745.jpg,Punctured Box,Punctured Box,0.9999996423721313
+Gaussian Noise,Torn Box/20261218_170113.jpg,Torn Box,Torn Box,0.7275285124778748
+Gaussian Noise,Torn Box/20261218_170119.jpg,Torn Box,Punctured Box,0.9987238049507141
+Gaussian Noise,Torn Box/20261218_170128.jpg,Torn Box,Punctured Box,0.9420945048332214
+Gaussian Noise,Torn Box/20261218_170153.jpg,Torn Box,Punctured Box,0.518927812576294
+Gaussian Noise,Torn Box/20261218_170159.jpg,Torn Box,Torn Box,0.7587088346481323
+Gaussian Noise,Torn Box/20261218_170217.jpg,Torn Box,Punctured Box,0.981765866279602
+Gaussian Noise,Torn Box/20261218_170223.jpg,Torn Box,Punctured Box,0.9992691874504089
+Gaussian Noise,Torn Box/20261218_170227.jpg,Torn Box,Punctured Box,0.9975312352180481
+Gaussian Noise,Torn Box/20261218_170321.jpg,Torn Box,Punctured Box,0.9874733686447144
+Gaussian Noise,Torn Box/20261218_170325.jpg,Torn Box,Punctured Box,0.7271184325218201
+Gaussian Noise,Torn Box/20261218_170329.jpg,Torn Box,Punctured Box,0.8401651382446289
+Gaussian Noise,Torn Box/20261218_170345.jpg,Torn Box,Punctured Box,0.930796205997467
+Gaussian Noise,Torn Box/20261218_170442.jpg,Torn Box,Punctured Box,0.4861317574977875
+Gaussian Noise,Torn Box/20261218_170500.jpg,Torn Box,Punctured Box,0.9998817443847656
+Gaussian Noise,Torn Box/20261218_170517.jpg,Torn Box,Punctured Box,0.985428512096405
+Gaussian Noise,Torn Box/20261218_170715.jpg,Torn Box,Intact Box,0.7855591773986816
+Gaussian Noise,Torn Box/20261218_170727.jpg,Torn Box,Punctured Box,0.8796095252037048
+Gaussian Noise,Torn Box/20261218_170744.jpg,Torn Box,Intact Box,0.4146946966648102
+Gaussian Noise,Torn Box/20261218_170752.jpg,Torn Box,Torn Box,0.6789360046386719
+Gaussian Noise,Torn Box/20261218_170822.jpg,Torn Box,Torn Box,0.8522294759750366
+Gaussian Noise,Torn Box/20261218_170831.jpg,Torn Box,Torn Box,0.6818618178367615
+Gaussian Noise,Torn Box/20261218_170847.jpg,Torn Box,Torn Box,0.789374053478241
+Gaussian Noise,Torn Box/20261218_170856.jpg,Torn Box,Torn Box,0.6945366263389587
+Gaussian Noise,Torn Box/20261218_171206.jpg,Torn Box,Torn Box,0.41475412249565125
+Gaussian Noise,Torn Box/20261218_171209.jpg,Torn Box,Torn Box,0.9401561617851257
+Gaussian Noise,Torn Box/20261218_171217.jpg,Torn Box,Torn Box,0.7397550940513611
+Gaussian Noise,Torn Box/20261218_171240.jpg,Torn Box,Torn Box,0.5704538226127625
+Gaussian Noise,Torn Box/20261218_171255.jpg,Torn Box,Punctured Box,0.6826533079147339
+Gaussian Noise,Torn Box/20261218_171302.jpg,Torn Box,Punctured Box,0.7918251156806946
+Gaussian Noise,Torn Box/20261218_171315.jpg,Torn Box,Torn Box,0.8948982357978821
+Gaussian Noise,Torn Box/20261218_171329.jpg,Torn Box,Torn Box,0.5879054069519043
+Gaussian Noise,Torn Box/20261218_171431.jpg,Torn Box,Intact Box,0.39527520537376404
+Gaussian Noise,Torn Box/20261218_171436.jpg,Torn Box,Torn Box,0.6514133214950562
+Gaussian Noise,Torn Box/20261218_171439.jpg,Torn Box,Torn Box,0.6639233827590942
+Gaussian Noise,Torn Box/20261218_171445.jpg,Torn Box,Punctured Box,0.833806037902832
+Gaussian Noise,Torn Box/20261218_171500.jpg,Torn Box,Punctured Box,0.9595197439193726
+Gaussian Noise,Torn Box/20261218_171550.jpg,Torn Box,Torn Box,0.6783749461174011
+Gaussian Noise,Torn Box/20261218_171603.jpg,Torn Box,Punctured Box,0.4504052996635437
+Gaussian Noise,Torn Box/20261218_171623.jpg,Torn Box,Punctured Box,0.9942507743835449
+Gaussian Noise,Torn Box/20261218_171638.jpg,Torn Box,Punctured Box,0.9936056137084961
+Gaussian Noise,Torn Box/20261218_171715.jpg,Torn Box,Punctured Box,0.9959839582443237
+Gaussian Noise,Torn Box/20261218_171718.jpg,Torn Box,Punctured Box,0.9771743416786194
+Gaussian Noise,Torn Box/20261218_171726.jpg,Torn Box,Punctured Box,0.9789233803749084
+Gaussian Noise,Torn Box/20261218_171734.jpg,Torn Box,Intact Box,0.308040976524353
+Partial Occlusion,Crushed Box/20261218_173120.jpg,Crushed Box,Crushed Box,0.6701642274856567
+Partial Occlusion,Crushed Box/20261218_173127.jpg,Crushed Box,Torn Box,0.7704814672470093
+Partial Occlusion,Crushed Box/20261218_173132.jpg,Crushed Box,Crushed Box,0.7532826066017151
+Partial Occlusion,Crushed Box/20261218_173139.jpg,Crushed Box,Torn Box,0.8704988360404968
+Partial Occlusion,Crushed Box/20261218_173203.jpg,Crushed Box,Torn Box,0.7380024194717407
+Partial Occlusion,Crushed Box/20261218_173438.jpg,Crushed Box,Crushed Box,0.7643728256225586
+Partial Occlusion,Crushed Box/20261218_173442.jpg,Crushed Box,Crushed Box,0.4944061040878296
+Partial Occlusion,Crushed Box/20261218_173449.jpg,Crushed Box,Crushed Box,0.8872905373573303
+Partial Occlusion,Crushed Box/20261218_173456.jpg,Crushed Box,Crushed Box,0.8167113661766052
+Partial Occlusion,Crushed Box/20261218_173522.jpg,Crushed Box,Intact Box,0.4490509629249573
+Partial Occlusion,Crushed Box/20261218_173612.jpg,Crushed Box,Torn Box,0.6983319520950317
+Partial Occlusion,Crushed Box/20261218_173618.jpg,Crushed Box,Torn Box,0.8409947156906128
+Partial Occlusion,Crushed Box/20261218_173623.jpg,Crushed Box,Torn Box,0.7789933085441589
+Partial Occlusion,Crushed Box/20261218_173629.jpg,Crushed Box,Torn Box,0.9773245453834534
+Partial Occlusion,Crushed Box/20261218_173635.jpg,Crushed Box,Torn Box,0.9322872757911682
+Partial Occlusion,Crushed Box/20261218_173652.jpg,Crushed Box,Torn Box,0.948549747467041
+Partial Occlusion,Crushed Box/20261218_173659.jpg,Crushed Box,Torn Box,0.9595451951026917
+Partial Occlusion,Crushed Box/20261218_173706.jpg,Crushed Box,Torn Box,0.9816442728042603
+Partial Occlusion,Crushed Box/20261218_173720.jpg,Crushed Box,Torn Box,0.9747306704521179
+Partial Occlusion,Crushed Box/20261218_173727.jpg,Crushed Box,Torn Box,0.7413052916526794
+Partial Occlusion,Crushed Box/20261218_174030.jpg,Crushed Box,Torn Box,0.5503525733947754
+Partial Occlusion,Crushed Box/20261218_174039.jpg,Crushed Box,Torn Box,0.9474676847457886
+Partial Occlusion,Crushed Box/20261218_174146.jpg,Crushed Box,Torn Box,0.5606422424316406
+Partial Occlusion,Crushed Box/20261218_174159.jpg,Crushed Box,Torn Box,0.950814425945282
+Partial Occlusion,Crushed Box/20261218_174223.jpg,Crushed Box,Torn Box,0.6475701332092285
+Partial Occlusion,Crushed Box/20261218_174313.jpg,Crushed Box,Crushed Box,0.9950501322746277
+Partial Occlusion,Crushed Box/20261218_174321.jpg,Crushed Box,Crushed Box,0.8500475287437439
+Partial Occlusion,Crushed Box/20261218_174330.jpg,Crushed Box,Torn Box,0.8638433218002319
+Partial Occlusion,Crushed Box/20261218_174349.jpg,Crushed Box,Intact Box,0.3962555229663849
+Partial Occlusion,Crushed Box/20261218_174407.jpg,Crushed Box,Torn Box,0.9156167507171631
+Partial Occlusion,Crushed Box/20261218_174450.jpg,Crushed Box,Crushed Box,0.9684996008872986
+Partial Occlusion,Crushed Box/20261218_174455.jpg,Crushed Box,Crushed Box,0.45168164372444153
+Partial Occlusion,Crushed Box/20261218_174522.jpg,Crushed Box,Torn Box,0.6808850169181824
+Partial Occlusion,Crushed Box/20261218_174532.jpg,Crushed Box,Torn Box,0.8470439910888672
+Partial Occlusion,Crushed Box/20261218_174545.jpg,Crushed Box,Intact Box,0.5447011590003967
+Partial Occlusion,Crushed Box/20261218_174622.jpg,Crushed Box,Torn Box,0.5449020266532898
+Partial Occlusion,Crushed Box/20261218_174632.jpg,Crushed Box,Crushed Box,0.5903394818305969
+Partial Occlusion,Crushed Box/20261218_174647.jpg,Crushed Box,Torn Box,0.9806990027427673
+Partial Occlusion,Crushed Box/20261218_174657.jpg,Crushed Box,Crushed Box,0.9569608569145203
+Partial Occlusion,Crushed Box/20261218_174722.jpg,Crushed Box,Torn Box,0.3863564133644104
+Partial Occlusion,Crushed Box/20261218_175058.jpg,Crushed Box,Crushed Box,0.7692992687225342
+Partial Occlusion,Intact Box/20261218_154334.jpg,Intact Box,Intact Box,0.7500032782554626
+Partial Occlusion,Intact Box/20261218_154350.jpg,Intact Box,Intact Box,0.7283673286437988
+Partial Occlusion,Intact Box/20261218_154405.jpg,Intact Box,Torn Box,0.8856204152107239
+Partial Occlusion,Intact Box/20261218_154417.jpg,Intact Box,Torn Box,0.8766536712646484
+Partial Occlusion,Intact Box/20261218_154432.jpg,Intact Box,Torn Box,0.9275046586990356
+Partial Occlusion,Intact Box/20261218_154444.jpg,Intact Box,Intact Box,0.5102708339691162
+Partial Occlusion,Intact Box/20261218_154500.jpg,Intact Box,Torn Box,0.9382298588752747
+Partial Occlusion,Intact Box/20261218_154621.jpg,Intact Box,Torn Box,0.9954327344894409
+Partial Occlusion,Intact Box/20261218_154656.jpg,Intact Box,Intact Box,0.8369950652122498
+Partial Occlusion,Intact Box/20261218_154754.jpg,Intact Box,Torn Box,0.911088228225708
+Partial Occlusion,Intact Box/20261218_155003.jpg,Intact Box,Torn Box,0.8530089855194092
+Partial Occlusion,Intact Box/20261218_155102.jpg,Intact Box,Intact Box,0.5929244160652161
+Partial Occlusion,Intact Box/20261218_155124.jpg,Intact Box,Intact Box,0.5777947306632996
+Partial Occlusion,Intact Box/20261218_155144.jpg,Intact Box,Torn Box,0.7463169097900391
+Partial Occlusion,Intact Box/20261218_155205.jpg,Intact Box,Intact Box,0.644620418548584
+Partial Occlusion,Intact Box/20261218_155224.jpg,Intact Box,Torn Box,0.990264892578125
+Partial Occlusion,Intact Box/20261218_155243.jpg,Intact Box,Intact Box,0.6595701575279236
+Partial Occlusion,Intact Box/20261218_155255.jpg,Intact Box,Intact Box,0.7677134275436401
+Partial Occlusion,Intact Box/20261218_155329.jpg,Intact Box,Torn Box,0.9616434574127197
+Partial Occlusion,Intact Box/20261218_155447.jpg,Intact Box,Torn Box,0.7634404897689819
+Partial Occlusion,Intact Box/20261218_155634.jpg,Intact Box,Intact Box,0.7333018779754639
+Partial Occlusion,Intact Box/20261218_155709.jpg,Intact Box,Intact Box,0.8513904809951782
+Partial Occlusion,Intact Box/20261218_155735.jpg,Intact Box,Torn Box,0.678994357585907
+Partial Occlusion,Intact Box/20261218_155748.jpg,Intact Box,Intact Box,0.7721020579338074
+Partial Occlusion,Intact Box/20261218_155826.jpg,Intact Box,Intact Box,0.9442601799964905
+Partial Occlusion,Intact Box/20261218_155908.jpg,Intact Box,Torn Box,0.8321175575256348
+Partial Occlusion,Intact Box/20261218_155929.jpg,Intact Box,Torn Box,0.8342827558517456
+Partial Occlusion,Intact Box/20261218_155944.jpg,Intact Box,Intact Box,0.7031581401824951
+Partial Occlusion,Intact Box/20261218_155959.jpg,Intact Box,Torn Box,0.5666115880012512
+Partial Occlusion,Intact Box/20261218_160050.jpg,Intact Box,Torn Box,0.9205130934715271
+Partial Occlusion,Intact Box/20261218_160134.jpg,Intact Box,Intact Box,0.7637311220169067
+Partial Occlusion,Intact Box/20261218_160429.jpg,Intact Box,Intact Box,0.7353293299674988
+Partial Occlusion,Intact Box/20261218_160501.jpg,Intact Box,Torn Box,0.6754530668258667
+Partial Occlusion,Intact Box/20261218_160516.jpg,Intact Box,Intact Box,0.9147078990936279
+Partial Occlusion,Intact Box/20261218_160539.jpg,Intact Box,Crushed Box,0.8473526239395142
+Partial Occlusion,Intact Box/20261218_160601.jpg,Intact Box,Intact Box,0.4618373215198517
+Partial Occlusion,Intact Box/20261218_160615.jpg,Intact Box,Torn Box,0.5638032555580139
+Partial Occlusion,Intact Box/20261218_160634.jpg,Intact Box,Intact Box,0.9729782938957214
+Partial Occlusion,Intact Box/20261218_160729.jpg,Intact Box,Intact Box,0.5277356505393982
+Partial Occlusion,Intact Box/20261218_160908.jpg,Intact Box,Intact Box,0.6847807765007019
+Partial Occlusion,Punctured Box/20261218_162853.jpg,Punctured Box,Torn Box,0.6904230713844299
+Partial Occlusion,Punctured Box/20261218_162858.jpg,Punctured Box,Punctured Box,0.9513587951660156
+Partial Occlusion,Punctured Box/20261218_162903.jpg,Punctured Box,Torn Box,0.5491140484809875
+Partial Occlusion,Punctured Box/20261218_162913.jpg,Punctured Box,Torn Box,0.9432849884033203
+Partial Occlusion,Punctured Box/20261218_162943.jpg,Punctured Box,Torn Box,0.9577404260635376
+Partial Occlusion,Punctured Box/20261218_163039.jpg,Punctured Box,Punctured Box,0.9962916374206543
+Partial Occlusion,Punctured Box/20261218_163116.jpg,Punctured Box,Punctured Box,0.9822177290916443
+Partial Occlusion,Punctured Box/20261218_163208.jpg,Punctured Box,Intact Box,0.6924154758453369
+Partial Occlusion,Punctured Box/20261218_163240.jpg,Punctured Box,Torn Box,0.8998085260391235
+Partial Occlusion,Punctured Box/20261218_163305.jpg,Punctured Box,Intact Box,0.9186129570007324
+Partial Occlusion,Punctured Box/20261218_163328.jpg,Punctured Box,Intact Box,0.5313974022865295
+Partial Occlusion,Punctured Box/20261218_163405.jpg,Punctured Box,Intact Box,0.9793582558631897
+Partial Occlusion,Punctured Box/20261218_163413.jpg,Punctured Box,Intact Box,0.44209325313568115
+Partial Occlusion,Punctured Box/20261218_163632.jpg,Punctured Box,Intact Box,0.6389822959899902
+Partial Occlusion,Punctured Box/20261218_163823.jpg,Punctured Box,Torn Box,0.8530538082122803
+Partial Occlusion,Punctured Box/20261218_163827.jpg,Punctured Box,Torn Box,0.9774438738822937
+Partial Occlusion,Punctured Box/20261218_163838.jpg,Punctured Box,Torn Box,0.5873130559921265
+Partial Occlusion,Punctured Box/20261218_163859.jpg,Punctured Box,Torn Box,0.7252588272094727
+Partial Occlusion,Punctured Box/20261218_163956.jpg,Punctured Box,Torn Box,0.9349669814109802
+Partial Occlusion,Punctured Box/20261218_164029.jpg,Punctured Box,Torn Box,0.9226228594779968
+Partial Occlusion,Punctured Box/20261218_164059.jpg,Punctured Box,Punctured Box,0.5033430457115173
+Partial Occlusion,Punctured Box/20261218_164217.jpg,Punctured Box,Torn Box,0.905595600605011
+Partial Occlusion,Punctured Box/20261218_164228.jpg,Punctured Box,Torn Box,0.9737550020217896
+Partial Occlusion,Punctured Box/20261218_164238.jpg,Punctured Box,Torn Box,0.9894492626190186
+Partial Occlusion,Punctured Box/20261218_164331.jpg,Punctured Box,Crushed Box,0.9314837455749512
+Partial Occlusion,Punctured Box/20261218_164338.jpg,Punctured Box,Torn Box,0.8864845037460327
+Partial Occlusion,Punctured Box/20261218_164351.jpg,Punctured Box,Torn Box,0.6428061127662659
+Partial Occlusion,Punctured Box/20261218_164534.jpg,Punctured Box,Torn Box,0.6657983064651489
+Partial Occlusion,Punctured Box/20261218_165106.jpg,Punctured Box,Intact Box,0.8710272312164307
+Partial Occlusion,Punctured Box/20261218_165116.jpg,Punctured Box,Punctured Box,0.9987367987632751
+Partial Occlusion,Punctured Box/20261218_165131.jpg,Punctured Box,Punctured Box,0.9992879033088684
+Partial Occlusion,Punctured Box/20261218_165139.jpg,Punctured Box,Punctured Box,0.9270972609519958
+Partial Occlusion,Punctured Box/20261218_165349.jpg,Punctured Box,Torn Box,0.5441710948944092
+Partial Occlusion,Punctured Box/20261218_165406.jpg,Punctured Box,Torn Box,0.4885009825229645
+Partial Occlusion,Punctured Box/20261218_165507.jpg,Punctured Box,Torn Box,0.6572631597518921
+Partial Occlusion,Punctured Box/20261218_165519.jpg,Punctured Box,Punctured Box,0.9951689839363098
+Partial Occlusion,Punctured Box/20261218_165553.jpg,Punctured Box,Punctured Box,0.8695418238639832
+Partial Occlusion,Punctured Box/20261218_165610.jpg,Punctured Box,Torn Box,0.48073238134384155
+Partial Occlusion,Punctured Box/20261218_165619.jpg,Punctured Box,Punctured Box,0.8737424612045288
+Partial Occlusion,Punctured Box/20261218_165628.jpg,Punctured Box,Torn Box,0.8603528738021851
+Partial Occlusion,Punctured Box/20261218_165745.jpg,Punctured Box,Punctured Box,0.9511102437973022
+Partial Occlusion,Torn Box/20261218_170113.jpg,Torn Box,Torn Box,0.8990835547447205
+Partial Occlusion,Torn Box/20261218_170119.jpg,Torn Box,Torn Box,0.6296034455299377
+Partial Occlusion,Torn Box/20261218_170128.jpg,Torn Box,Torn Box,0.9356092810630798
+Partial Occlusion,Torn Box/20261218_170153.jpg,Torn Box,Torn Box,0.9820795059204102
+Partial Occlusion,Torn Box/20261218_170159.jpg,Torn Box,Torn Box,0.9779393076896667
+Partial Occlusion,Torn Box/20261218_170217.jpg,Torn Box,Torn Box,0.6854340434074402
+Partial Occlusion,Torn Box/20261218_170223.jpg,Torn Box,Punctured Box,0.7961703538894653
+Partial Occlusion,Torn Box/20261218_170227.jpg,Torn Box,Punctured Box,0.8019254207611084
+Partial Occlusion,Torn Box/20261218_170321.jpg,Torn Box,Torn Box,0.7376515865325928
+Partial Occlusion,Torn Box/20261218_170325.jpg,Torn Box,Crushed Box,0.36438989639282227
+Partial Occlusion,Torn Box/20261218_170329.jpg,Torn Box,Torn Box,0.9064114093780518
+Partial Occlusion,Torn Box/20261218_170345.jpg,Torn Box,Torn Box,0.8694502115249634
+Partial Occlusion,Torn Box/20261218_170442.jpg,Torn Box,Crushed Box,0.5238134264945984
+Partial Occlusion,Torn Box/20261218_170500.jpg,Torn Box,Punctured Box,0.9700397849082947
+Partial Occlusion,Torn Box/20261218_170517.jpg,Torn Box,Punctured Box,0.9010541439056396
+Partial Occlusion,Torn Box/20261218_170715.jpg,Torn Box,Torn Box,0.5375851988792419
+Partial Occlusion,Torn Box/20261218_170727.jpg,Torn Box,Punctured Box,0.45404231548309326
+Partial Occlusion,Torn Box/20261218_170744.jpg,Torn Box,Crushed Box,0.9443284869194031
+Partial Occlusion,Torn Box/20261218_170752.jpg,Torn Box,Torn Box,0.7330799698829651
+Partial Occlusion,Torn Box/20261218_170822.jpg,Torn Box,Torn Box,0.9941841959953308
+Partial Occlusion,Torn Box/20261218_170831.jpg,Torn Box,Torn Box,0.830575704574585
+Partial Occlusion,Torn Box/20261218_170847.jpg,Torn Box,Torn Box,0.6695358157157898
+Partial Occlusion,Torn Box/20261218_170856.jpg,Torn Box,Torn Box,0.6481010317802429
+Partial Occlusion,Torn Box/20261218_171206.jpg,Torn Box,Torn Box,0.9963938593864441
+Partial Occlusion,Torn Box/20261218_171209.jpg,Torn Box,Torn Box,0.9902025461196899
+Partial Occlusion,Torn Box/20261218_171217.jpg,Torn Box,Torn Box,0.9392410516738892
+Partial Occlusion,Torn Box/20261218_171240.jpg,Torn Box,Torn Box,0.997635006904602
+Partial Occlusion,Torn Box/20261218_171255.jpg,Torn Box,Torn Box,0.9952026605606079
+Partial Occlusion,Torn Box/20261218_171302.jpg,Torn Box,Torn Box,0.998390793800354
+Partial Occlusion,Torn Box/20261218_171315.jpg,Torn Box,Torn Box,0.9828031063079834
+Partial Occlusion,Torn Box/20261218_171329.jpg,Torn Box,Torn Box,0.8548592329025269
+Partial Occlusion,Torn Box/20261218_171431.jpg,Torn Box,Torn Box,0.4195450246334076
+Partial Occlusion,Torn Box/20261218_171436.jpg,Torn Box,Torn Box,0.9759534597396851
+Partial Occlusion,Torn Box/20261218_171439.jpg,Torn Box,Torn Box,0.9777898788452148
+Partial Occlusion,Torn Box/20261218_171445.jpg,Torn Box,Crushed Box,0.7592982053756714
+Partial Occlusion,Torn Box/20261218_171500.jpg,Torn Box,Torn Box,0.473499059677124
+Partial Occlusion,Torn Box/20261218_171550.jpg,Torn Box,Torn Box,0.8282445073127747
+Partial Occlusion,Torn Box/20261218_171603.jpg,Torn Box,Crushed Box,0.7319768667221069
+Partial Occlusion,Torn Box/20261218_171623.jpg,Torn Box,Punctured Box,0.9916329383850098
+Partial Occlusion,Torn Box/20261218_171638.jpg,Torn Box,Intact Box,0.6685580015182495
+Partial Occlusion,Torn Box/20261218_171715.jpg,Torn Box,Torn Box,0.7247416973114014
+Partial Occlusion,Torn Box/20261218_171718.jpg,Torn Box,Crushed Box,0.5257010459899902
+Partial Occlusion,Torn Box/20261218_171726.jpg,Torn Box,Torn Box,0.509869396686554
+Partial Occlusion,Torn Box/20261218_171734.jpg,Torn Box,Torn Box,0.8517863750457764

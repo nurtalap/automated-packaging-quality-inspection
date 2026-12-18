@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,val_loss,val_accuracy,val_precision,val_recall,val_f1,training_time_sec,total_parameters,trainable_parameters
+E4_Fine_Tuning,42,6,1.0108695653768687,0.7038461538461539,0.6206528756689229,0.5706836397925507,0.5784619864562617,154.91121339797974,11178564,8395780

@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,val_loss,val_accuracy,val_precision,val_recall,val_f1,training_time_sec,total_parameters,trainable_parameters
+E2_ResNet18,7777,9,0.8893087423764743,0.6961538461538461,0.5959719142645972,0.5219931636020745,0.5250137736582836,128.00164103507996,11178564,2052

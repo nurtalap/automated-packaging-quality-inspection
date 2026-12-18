@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,val_loss,val_accuracy,val_precision,val_recall,val_f1,training_time_sec,total_parameters,trainable_parameters
+E6_Weighted_Loss,42,6,1.0117642420988817,0.7115384615384616,0.6326318179677162,0.5804255068363978,0.589430802563871,154.33647799491882,11178564,8395780

@@ -1,0 +1,2 @@
+experiment,seed,best_epoch,val_loss,val_accuracy,val_precision,val_recall,val_f1,training_time_sec,total_parameters,trainable_parameters
+E7_CBAM,42,8,1.158241041807028,0.6923076923076923,0.6631217061923583,0.5474493163602075,0.5470929084735054,149.96786451339722,11211430,8428646
